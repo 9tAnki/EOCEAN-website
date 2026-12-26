@@ -41,6 +41,7 @@ button:disabled {
   cursor: default;
 }
 button:focus-visible,
+a:focus-visible,
 [tabindex]:focus-visible {
   outline: 3px solid #a84106;
   outline-offset: 4px;
@@ -573,7 +574,7 @@ nav button {
 .next-note svg {
   transition: transform 0.2s;
 }
-.on-platform:hover .check-platform svg,
+.check-platform:hover svg,
 .next-note:hover svg {
   transform: translateX(3px);
 }
@@ -818,7 +819,7 @@ nav button {
 .save,
 .next-note,
 #surprise,
-.copy-address,
+.play-link,
 .game-picker,
 .saved-item,
 .saved-list li {
@@ -1153,7 +1154,7 @@ nav button {
   padding-block: 45px;
   text-align: center;
 }
-.copy-address,
+.play-link,
 .next-note,
 .save {
   position: relative;
@@ -1175,23 +1176,35 @@ nav button {
     background-color 0.18s,
     box-shadow 0.18s;
 }
-.copy-address {
+.play-link {
+  text-decoration: none;
+  touch-action: manipulation;
   font-size: 14px;
   min-height: 42px;
 }
-.copy-address svg {
+.play-link svg {
   width: 1.1em;
   height: 1.1em;
 }
-.copy-address:active,
+.play-link:active,
 .save:active,
 .next-note:active {
   transform: translateY(3px);
   box-shadow: none;
 }
-.release-list .feedback:not(:empty) {
-  grid-column: 2/-1;
-  margin-top: 8px;
+.main-status .play-link {
+  font-size: 1em;
+  padding: 8px 13px 8px 10px;
+}
+.main-status .play-link svg:first-child {
+  width: 1.5em;
+  height: 1.5em;
+}
+.play-link svg:last-child {
+  transition: transform 0.2s;
+}
+.play-link:hover svg:last-child {
+  transform: translate(1px, -1px);
 }
 .feedback.manual {
   overflow-wrap: anywhere;
@@ -1507,11 +1520,11 @@ dialog .close {
   }
   .game:hover,
   .next-note:hover,
-  .copy-address:hover,
+  .play-link:hover,
   .save:hover {
     transform: translateY(-3px);
   }
-  .copy-address:hover,
+  .play-link:hover,
   .next-note:hover {
     background: #ffbf52;
   }
@@ -1830,7 +1843,7 @@ dialog .close {
   .paper {
     padding: 10px 20px;
   }
-  .copy-address {
+  .release-list .play-link {
     margin-top: 10px;
     grid-column: 2/-1;
     justify-self: start;
@@ -1901,7 +1914,7 @@ dialog .close {
   .board-picture {
     display: none;
   }
-  .copy-address {
+  .release-list .play-link {
     grid-column: auto;
     margin: 0;
   }
@@ -1978,7 +1991,7 @@ dialog .close {
   .paper {
     padding-inline: 18px;
   }
-  .copy-address {
+  .release-list .play-link {
     grid-column: 2/-1;
     margin-top: 10px;
   }
@@ -2291,7 +2304,7 @@ dialog .close {
   .cover {
     border-width: 3px;
   }
-  .copy-address {
+  .play-link {
     font-size: 13px;
     min-height: 37px;
     padding: 8px 11px;

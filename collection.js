@@ -1,4 +1,14 @@
-// The first entry is the featured status. Only confirmed public versions have a copy action.
+// The first release is featured. Unreleased builds never get a play link.
+function playUrl(release) {
+  if (release.stage !== "live" || !release.address) return null;
+  try {
+    const url = new URL(release.address);
+    return url.protocol === "https:" ? url.href : null;
+  } catch {
+    return null;
+  }
+}
+
 const platforms = {
   tap: ["TapTap Play", "TapTap Play"],
   wx: ["微信小游戏", "WeChat Mini Games"],
@@ -20,8 +30,8 @@ const games = {
       tap: {
         stage: "live",
         details: [
-          "社区版共 30 关，复制地址即可在浏览器打开。",
-          "The 30-level community edition is live. Paste the address into your browser to play.",
+          "社区版共 30 关，打开浏览器就能玩。",
+          "Play all 30 levels of the community edition in your browser.",
         ],
         address: "https://play.taptap.com/p/5apcj5-ginger-s-skewer-shop",
       },

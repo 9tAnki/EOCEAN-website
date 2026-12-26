@@ -12,7 +12,7 @@ const album = $("#album");
 const saved = $("#saved");
 const nav = $("#nav");
 const menu = $("#menu-toggle");
-const check = $(".on-platform");
+const check = $(".check-platform");
 let current = featured[0];
 let noteIndex = 0;
 let posterIndex = -1;
@@ -121,6 +121,24 @@ greeting.addEventListener("click", () => {
   }, 2200);
 });
 
+function createPlayLink(id, key, featured = false) {
+  const url = playUrl(games[id].releases[key]);
+  if (!url) return null;
+  const platform = platforms[key][lang];
+  const label = featured ? tr(`前往 ${platform}`, `Open ${platform}`) : tr("立即游玩", "Play now");
+  const link = document.createElement("a");
+  link.className = "play-link";
+  link.href = url;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.setAttribute(
+    "aria-label",
+    tr(`${label} · 《${titleOf(id)}》（新标签页打开）`, `${label} · ${titleOf(id)} (opens in a new tab)`),
+  );
+  link.innerHTML = (featured ? icon(key) : "") + label + icon("external");
+  return link;
+}
+
 function showFeature(id) {
   current = id;
   const game = games[id];
@@ -142,8 +160,11 @@ function showFeature(id) {
     $$(".painting")[i].classList.toggle("current", selected);
   });
   const [key, release] = Object.entries(game.releases)[0];
-  $(".main-status").innerHTML =
-    `${icon(key)}<b>${platforms[key][lang]}</b><span class="stage ${release.stage}">${stages[release.stage][lang]}</span>`;
+  const status = $(".main-status");
+  const link = createPlayLink(id, key, true);
+  if (link) status.replaceChildren(link);
+  else
+    status.innerHTML = `${icon(key)}<b>${platforms[key][lang]}</b><span class="stage ${release.stage}">${stages[release.stage][lang]}</span>`;
   const shot = $(".peek img");
   shot.src = game.shot.src;
   $(".peek").setAttribute("aria-label", tr("查看", "See ") + titleOf(id) + tr("实机画面", " in action"));
@@ -172,7 +193,6 @@ function jumpToPlatforms(id) {
 }
 check.addEventListener("click", () => jumpToPlatforms(current));
 
-// A release is public only when its record carries a public address.
 function renderPlatforms(id) {
   picker.value = id;
   const game = games[id];
@@ -188,16 +208,8 @@ function renderPlatforms(id) {
    <h3>${platforms[key][lang]} <span class="stage ${row.stage}">${stages[row.stage][lang]}</span></h3>
    <p>${row.details?.[lang] ?? tr("微信小游戏版正在制作，开放时间待定。", "The WeChat version is in development. No release date yet.")}</p>
    </div>`;
-    if (row.stage === "live" && row.address) {
-      const copy = document.createElement("button");
-      copy.className = "copy-address";
-      copy.innerHTML = icon("copy") + tr("复制作品地址", "Copy address");
-      const response = document.createElement("span");
-      response.className = "feedback";
-      response.setAttribute("role", "status");
-      copy.addEventListener("click", () => copyText(row.address, copy, response));
-      li.append(copy, response);
-    }
+    const link = createPlayLink(id, key);
+    if (link) li.append(link);
     list.append(li);
   }
   const unknown = Object.keys(platforms).filter((key) => !(key in game.releases));
@@ -486,14 +498,14 @@ $$("dialog").forEach((dialog) => {
 });
 
 const timers = new WeakMap();
-async function copyText(value, button, feedback) {
+async function copyEmail(button) {
+  const value = button.textContent.trim();
+  const feedback = button.nextElementSibling;
   clearTimeout(timers.get(button));
   feedback.classList.remove("manual");
   try {
     await navigator.clipboard.writeText(value);
-    feedback.textContent = value.includes("@")
-      ? tr("邮箱已复制", "Email copied")
-      : tr("作品地址已复制", "Address copied");
+    feedback.textContent = tr("邮箱已复制", "Email copied");
   } catch {
     feedback.classList.add("manual");
     feedback.textContent = tr("可手动复制 ", "Copy manually ");
@@ -514,11 +526,7 @@ async function copyText(value, button, feedback) {
     }, 2300),
   );
 }
-$$(".email").forEach((button) =>
-  button.addEventListener("click", () =>
-    copyText(button.textContent.trim(), button, button.nextElementSibling),
-  ),
-);
+$$(".email").forEach((button) => button.addEventListener("click", () => copyEmail(button)));
 
 const words = $$("[data-en]").map((el) => [el, el.textContent.trim()]);
 const labels = $$("[data-en-label]").map((el) => [el, el.getAttribute("aria-label")]);

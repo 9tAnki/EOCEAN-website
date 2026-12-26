@@ -8,7 +8,10 @@ execFileSync(process.execPath, ["build.mjs"]);
 const html = readFileSync("dist/index.html", "utf8");
 const app = readFileSync("dist/app.js", "utf8");
 const catalog = readFileSync("dist/collection.js", "utf8");
-const { games, platforms, stages } = runInNewContext(catalog + "\n;({games,platforms,stages})");
+const { games, platforms, stages, playUrl } = runInNewContext(
+  catalog + "\n;({games,platforms,stages,playUrl})",
+  { URL },
+);
 const ids = Object.keys(games);
 const featured = ids.filter((id) => games[id].shot);
 const upcoming = ids.filter((id) => !games[id].shot);
@@ -121,7 +124,23 @@ test("All label and control targets exist and UI IDs are unique", () => {
   assert.match(html, /<script src="collection.js" defer><\/script>\s*<script src="app.js" defer><\/script>/);
 });
 
-test("The site is self-contained and shows Anson's address without outbound navigation", () => {
+test("Only a live version with a public HTTPS address gets a direct link", () => {
+  const live = games.orange.releases.tap;
+  const rows = Object.values(games).flatMap((game) => Object.values(game.releases));
+  assert.deepEqual(rows.map(playUrl).filter(Boolean), [live.address]);
+  for (const stage of Object.keys(stages).filter((stage) => stage !== "live")) {
+    assert.equal(playUrl({ ...live, stage }), null);
+  }
+  for (const address of [undefined, "", "not a URL", "http://example.org", "/game"]) {
+    assert.equal(playUrl({ ...live, address }), null);
+  }
+  assert.doesNotMatch(
+    app + catalog + html,
+    /copy-address|复制作品地址|复制地址|Copy address|Paste the address/i,
+  );
+});
+
+test("Assets stay local and the email contact remains available", () => {
   assert.doesNotMatch(
     html + app,
     /<(?:a|iframe)\b|(?:src|href)="(?:https?:|\/\/)|亿澳芯科技|mailto:|window\.open\(|location\.(?:href|assign|replace)/i,

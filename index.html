@@ -30,6 +30,16 @@
           stroke-linejoin="round"
         />
       </symbol>
+      <symbol id="external" viewBox="0 0 24 24">
+        <path
+          d="M6 18 18 6M7 6h11v11"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2.6"
+        />
+      </symbol>
       <symbol id="copy" viewBox="0 0 24 24">
         <g fill="none" stroke="currentColor" stroke-width="2">
           <rect x="8" y="8" width="13" height="13" rx="3" />
@@ -288,12 +298,12 @@
             </article>
           </div>
 
-          <button class="on-platform" aria-controls="platforms">
+          <div class="on-platform">
             <span class="main-status" aria-live="polite"></span>
-            <span class="check-platform"
-              ><span data-en="Platforms">全部平台</span><svg aria-hidden="true"><use href="#arrow" /></svg
-            ></span>
-          </button>
+            <button class="check-platform" aria-controls="platforms">
+              <span data-en="Platforms">全部平台</span><svg aria-hidden="true"><use href="#arrow" /></svg>
+            </button>
+          </div>
           <div class="chooser" role="group" aria-label="切换游戏" data-en-label="Switch games">
             <button class="game" aria-pressed="true" aria-controls="orange">
               <img src="art/orange-icon.webp" width="54" height="54" alt="" /><span data-en="Skewer Shop"
