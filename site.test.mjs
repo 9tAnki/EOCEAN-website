@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { runInNewContext } from "node:vm";
+import { createHash } from "node:crypto";
 
 execFileSync(process.execPath, ["build.mjs"]);
 const html = readFileSync("dist/index.html", "utf8");
@@ -121,7 +122,21 @@ test("All label and control targets exist and UI IDs are unique", () => {
     "intro",
   ])
     assert.ok(ids.includes(id), id);
-  assert.match(html, /<script src="collection.js" defer><\/script>\s*<script src="app.js" defer><\/script>/);
+  assert.match(
+    html,
+    /<script src="collection\.js\?v=\w+" defer><\/script>\s*<script src="app\.js\?v=\w+" defer><\/script>/,
+  );
+});
+
+test("Every script and stylesheet URL identifies the contents currently deployed", () => {
+  for (const file of ["site.css", "collection.js", "app.js"]) {
+    const version = createHash("sha256")
+      .update(readFileSync("dist/" + file))
+      .digest("hex")
+      .slice(0, 12);
+    assert.ok(html.includes(`"${file}?v=${version}"`), file);
+  }
+  assert.equal(html.replace(/\?v=[a-f0-9]{12}/g, ""), readFileSync("index.html", "utf8"));
 });
 
 test("Only a live version with a public HTTPS address gets a direct link", () => {
@@ -155,7 +170,7 @@ test("The production bundle includes exactly the referenced public files", () =>
   assert.deepEqual(readdirSync("dist/art").sort(), [...assets].map((file) => file.slice(4)).sort());
   for (const path of [...assets, ...sources]) {
     const data = readFileSync("dist/" + path);
-    assert.deepEqual(data, readFileSync(path));
+    if (path !== "index.html") assert.deepEqual(data, readFileSync(path));
     if (path.endsWith(".webp")) assert.equal(data.toString("ascii", 8, 12), "WEBP");
     if (path.endsWith(".svg")) assert.match(data.toString(), /^<svg\b/);
   }
