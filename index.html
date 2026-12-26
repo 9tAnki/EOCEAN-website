@@ -7,7 +7,7 @@
     <title>EOCEAN · Anson 的小游戏</title>
     <meta
       name="description"
-      content="Anson 的个人游戏作品集。来看看《小橘烤串》《深岩守望》和正在制作的小游戏。微信小游戏可玩，Google Play 即将上架。"
+      content="Anson 的个人游戏作品集。来看看《小橘烤串》《深岩守望》和正在制作的小游戏。《小橘烤串》已在 TapTap Play 上线，查看各款游戏的平台进度与实机画面。"
     />
     <meta property="og:title" content="EOCEAN · Anson 的小游戏" />
     <meta property="og:description" content="小橘的烤串摊开张了，深岩的矿道也需要你来守。" />
@@ -15,6 +15,7 @@
     <meta property="og:type" content="website" />
     <link rel="icon" type="image/svg+xml" href="art/pad.svg" />
     <link rel="stylesheet" href="site.css" />
+    <script src="collection.js" defer></script>
     <script src="app.js" defer></script>
   </head>
   <body>
@@ -41,6 +42,126 @@
           <path d="M10 5.5V10l3 1.8" />
         </g>
       </symbol>
+      <symbol id="heart" viewBox="0 0 24 24">
+        <path
+          d="M20.65 5.55a5.4 5.4 0 0 0-7.65 0L12 6.6l-1-1.05a5.4 5.4 0 0 0-7.65 7.64L12 21.5l8.65-8.31a5.4 5.4 0 0 0 0-7.64Z"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linejoin="round"
+          fill="var(--heart,none)"
+        />
+      </symbol>
+      <symbol id="down" viewBox="0 0 24 24">
+        <path
+          d="M5 9l7 7 7-7"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path
+          d="M3 12h17m-7-7 7 7-7 7"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </symbol>
+      <symbol id="camera" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="2.15">
+          <path
+            d="M3.5 7A1.5 1.5 0 0 0 2 8.5v10A1.5 1.5 0 0 0 3.5 20h17a1.5 1.5 0 0 0 1.5-1.5v-10A1.5 1.5 0 0 0 20.5 7H17l-2-3H9L7 7Z"
+            stroke-linejoin="round"
+          />
+          <circle cx="12" cy="13" r="4" />
+        </g>
+      </symbol>
+      <symbol id="close" viewBox="0 0 24 24">
+        <path
+          d="m6 6 12 12M6 18 18 6"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.4"
+          stroke-linecap="round"
+        />
+      </symbol>
+      <symbol id="menu" viewBox="0 0 24 24">
+        <path d="M3 5h18M3 12h18M3 19h18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
+      </symbol>
+      <symbol id="shuffle" viewBox="0 0 32 32">
+        <g transform="rotate(15 16 16)" stroke="#46291b" stroke-width="2.2" stroke-linejoin="round">
+          <rect x="5" y="6" width="23" height="23" rx="6" fill="#ff7842" />
+          <rect x="3" y="3" width="23" height="23" rx="6" fill="#ffe57f" />
+          <path
+            stroke-linecap="round"
+            stroke-width="4"
+            d="M9.2 9.2h0m10.6 0h0M14.5 14.5h0m-5.3 5.3h0m10.6 0h0"
+          />
+        </g>
+      </symbol>
+      <symbol id="wx" viewBox="0 0 32 28">
+        <path
+          fill="#06b859"
+          d="M12.7 1C5.9 1 .5 5.3.5 10.8c0 3.1 1.8 5.7 4.7 7.6l-1.1 3.8 4.3-2.4q1.6.5 3.3.6a8 8 0 0 1-.4-2.5c0-5.4 5.1-9.9 11.6-9.9h1.3C22.8 3.9 18.1 1 12.7 1Z"
+        />
+        <path
+          fill="#06b859"
+          d="M31.6 17.8c0-4.6-4.3-8.2-9.8-8.2-5.1 0-9.4 3.6-9.4 8.2s4.3 8.1 9.4 8.1q1.8 0 3.6-.5l3.7 2-.9-3.1c2.2-1.6 3.4-3.8 3.4-6.5Z"
+        />
+        <g fill="white">
+          <circle cx="8.4" cy="8.1" r="1.45" />
+          <circle cx="16.5" cy="8.1" r="1.45" />
+          <circle cx="18.8" cy="15.7" r="1.2" />
+          <circle cx="25.1" cy="15.7" r="1.2" />
+        </g>
+      </symbol>
+      <symbol id="android" viewBox="0 0 24 26">
+        <path fill="#4285f4" d="M2 1 14 13 2 25Q1 24 1 22V4Q1 2 2 1Z" />
+        <path fill="#34a853" d="m2 1 12 12 4-4L5 .8Q3-.3 2 1Z" />
+        <path fill="#ea4335" d="m2 25 12-12 4 4-13 8.2Q3 26.4 2 25Z" />
+        <path fill="#fbbc04" d="m14 13 4-4 4 2.2q2.6 1.8 0 3.6L18 17Z" />
+      </symbol>
+      <symbol id="douyin" viewBox="0 0 32 32">
+        <rect width="32" height="32" rx="8" fill="#191923" />
+        <path
+          id="note"
+          d="M17 5h4c.6 3.6 2.4 5.3 6 5.6v4.3a10 10 0 0 1-6-2v6.8a7.7 7.7 0 1 1-7.9-7.8h.9v4.4c-4.9-.7-5.7 6.6-.5 6.6a3.5 3.5 0 0 0 3.5-3.6Z"
+          fill="#26ebee"
+          transform="translate(-.7 -.6)"
+        />
+        <path
+          d="M17 5h4c.6 3.6 2.4 5.3 6 5.6v4.3a10 10 0 0 1-6-2v6.8a7.7 7.7 0 1 1-7.9-7.8h.9v4.4c-4.9-.7-5.7 6.6-.5 6.6a3.5 3.5 0 0 0 3.5-3.6Z"
+          fill="#ff2851"
+          transform="translate(.7 .6)"
+        />
+        <path
+          d="M17 5h4c.6 3.6 2.4 5.3 6 5.6v4.3a10 10 0 0 1-6-2v6.8a7.7 7.7 0 1 1-7.9-7.8h.9v4.4c-4.9-.7-5.7 6.6-.5 6.6a3.5 3.5 0 0 0 3.5-3.6Z"
+          fill="white"
+        />
+      </symbol>
+      <symbol id="tap" viewBox="0 0 36 36">
+        <rect x="1" y="1" width="34" height="34" rx="10" fill="#0bc5c9" />
+        <path d="m12.7 9 13 7.1q3.2 1.9 0 3.8l-13 7.1q-2.6 1.2-2.6-1.8V10.8Q10.1 8 12.7 9Z" fill="white" />
+      </symbol>
+      <symbol id="megaphone" viewBox="0 0 52 52">
+        <g
+          stroke="#402b22"
+          stroke-linejoin="round"
+          stroke-linecap="round"
+          stroke-width="2.7"
+          transform="rotate(-16 26 26)"
+        >
+          <path d="M10 28l6 15q4 4 8-1l-4-13Z" fill="#e99440" />
+          <path d="M9 15q-5 0-5 8t5 8h11l17 7V7l-17 8Z" fill="#ff7042" />
+          <path d="M19 15 36 7v31L19 31Z" fill="#ffde84" />
+          <ellipse cx="37" cy="22.5" rx="5" ry="16" fill="#ff8050" />
+          <path d="M46 12l3-3m-3 22 3 3m-3-13h5" stroke-width="2.8" />
+        </g>
+      </symbol>
     </svg>
     <header>
       <div class="wrap head">
@@ -48,19 +169,34 @@
           <img class="pad" src="art/pad.svg" width="50" height="41" alt="" />
           <img class="wordmark" src="art/name.svg" width="121" height="22" alt="EOCEAN" />
         </button>
-        <nav aria-label="主导航" data-en-label="Main">
+        <nav id="nav" aria-label="主导航" data-en-label="Main">
           <button data-go="featured" aria-current="location" data-en="Games">精选游戏</button>
           <button data-go="upcoming" data-en="Coming soon">即将推出</button>
-          <button id="about" aria-haspopup="dialog" data-en="About me">关于我</button>
+          <button data-go="platforms" data-en="Platforms">平台进度</button
+          ><button id="about" aria-haspopup="dialog" data-en="About me">关于我</button>
         </nav>
-        <button class="language" aria-label="切换到英文" data-en-label="Switch to Chinese">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
-            <circle cx="12" cy="12" r="9.6" />
-            <ellipse cx="12" cy="12" rx="4.25" ry="9.6" />
-            <path d="M2.5 12h19" />
-          </svg>
-          <span data-en="中文">EN</span>
-        </button>
+        <div class="tools">
+          <button id="wishlist" aria-label="想玩清单" data-en-label="Wishlist" aria-haspopup="dialog">
+            <svg aria-hidden="true"><use href="#heart" /></svg><span id="saved-count" hidden></span></button
+          ><button class="language" aria-label="切换到英文" data-en-label="Switch to Chinese">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.6" />
+              <ellipse cx="12" cy="12" rx="4.25" ry="9.6" />
+              <path d="M2.5 12h19" />
+            </svg>
+            <span data-en="中文">EN</span>
+          </button>
+          <button
+            id="menu-toggle"
+            aria-expanded="false"
+            aria-controls="nav"
+            aria-label="菜单"
+            data-en-label="Menu"
+          >
+            <svg aria-hidden="true"><use href="#menu" /></svg
+            ><svg aria-hidden="true"><use href="#close" /></svg>
+          </button>
+        </div>
       </div>
     </header>
     <main>
@@ -92,6 +228,7 @@
           />
           <div class="flecks"><i></i><i></i><i></i><i></i></div>
         </div>
+        <button id="greet" aria-label="和小橘打招呼"><span class="speech" role="status"></span></button>
         <div class="wrap hero-inner">
           <div class="copy" aria-live="polite" aria-atomic="true">
             <article id="orange" aria-labelledby="orange-name">
@@ -112,15 +249,15 @@
                 </svg>
                 <span data-en="Food puzzle">休闲益智 · 美食消除</span>
               </div>
-              <h1 id="orange-name" aria-label="小橘烤串" data-en-label="Orange’s Skewer Stall">
+              <h1 id="orange-name" aria-label="小橘烤串" data-en-label="Ginger’s Skewer Shop">
                 <img src="art/orange-title.svg" width="460" height="126" alt="小橘烤串" />
                 <span lang="en"
-                  >Orange’s<br />
-                  Skewer Stall</span
+                  >Ginger’s<br />
+                  Skewer Shop</span
                 >
               </h1>
               <p
-                data-en="Pick ingredients off the skewers and match Orange’s order before your tray fills up!"
+                data-en="Pick ingredients off the skewers and match Ginger’s order before your tray fills up!"
               >
                 小橘的烤串摊开张啦！从签子上取食材，趁盘子还没装满，凑齐它想吃的那一串。
               </p>
@@ -150,39 +287,16 @@
               </p>
             </article>
           </div>
-          <div class="platforms">
-            <div class="wechat">
-              <svg viewBox="0 0 32 28" aria-hidden="true">
-                <path
-                  fill="#06b859"
-                  d="M12.7 1C5.9 1 .5 5.3.5 10.8c0 3.1 1.8 5.7 4.7 7.6l-1.1 3.8 4.3-2.4q1.6.5 3.3.6a8 8 0 0 1-.4-2.5c0-5.4 5.1-9.9 11.6-9.9h1.3C22.8 3.9 18.1 1 12.7 1Z"
-                />
-                <path
-                  fill="#06b859"
-                  d="M31.6 17.8c0-4.6-4.3-8.2-9.8-8.2-5.1 0-9.4 3.6-9.4 8.2s4.3 8.1 9.4 8.1q1.8 0 3.6-.5l3.7 2-.9-3.1c2.2-1.6 3.4-3.8 3.4-6.5Z"
-                />
-                <g fill="white">
-                  <circle cx="8.4" cy="8.1" r="1.45" />
-                  <circle cx="16.5" cy="8.1" r="1.45" />
-                  <circle cx="18.8" cy="15.7" r="1.2" />
-                  <circle cx="25.1" cy="15.7" r="1.2" />
-                </g>
-              </svg>
-              <span data-en="WeChat Games">微信小游戏</span>
-            </div>
-            <div class="play">
-              <svg viewBox="0 0 24 26" aria-hidden="true">
-                <path fill="#4285f4" d="M2 1 14 13 2 25Q1 24 1 22V4Q1 2 2 1Z" />
-                <path fill="#34a853" d="m2 1 12 12 4-4L5 .8Q3-.3 2 1Z" />
-                <path fill="#ea4335" d="m2 25 12-12 4 4-13 8.2Q3 26.4 2 25Z" />
-                <path fill="#fbbc04" d="m14 13 4-4 4 2.2q2.6 1.8 0 3.6L18 17Z" />
-              </svg>
-              Google Play <span data-en="Coming soon">即将上架</span>
-            </div>
-          </div>
+
+          <button class="on-platform" aria-controls="platforms">
+            <span class="main-status" aria-live="polite"></span>
+            <span class="check-platform"
+              ><span data-en="Platforms">全部平台</span><svg aria-hidden="true"><use href="#arrow" /></svg
+            ></span>
+          </button>
           <div class="chooser" role="group" aria-label="切换游戏" data-en-label="Switch games">
             <button class="game" aria-pressed="true" aria-controls="orange">
-              <img src="art/orange-icon.webp" width="54" height="54" alt="" /><span data-en="Skewer Stall"
+              <img src="art/orange-icon.webp" width="54" height="54" alt="" /><span data-en="Skewer Shop"
                 >小橘烤串</span
               >
             </button>
@@ -193,6 +307,13 @@
             </button>
           </div>
         </div>
+        <button class="peek" aria-haspopup="dialog" aria-controls="guide">
+          <span class="photo"><img src="art/orange-scene.webp" alt="" width="390" height="844" /></span>
+          <span class="photo-label"
+            ><svg aria-hidden="true"><use href="#camera" /></svg><span data-en="In-game">实机画面</span
+            ><svg aria-hidden="true"><use href="#chevron" /></svg
+          ></span>
+        </button>
         <svg class="wave" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true">
           <path
             fill="currentColor"
@@ -215,87 +336,60 @@
             </svg>
             <span data-en="Coming soon">即将推出</span>
           </h2>
+
           <div class="arrows">
-            <button aria-label="上一组" data-en-label="Previous games" aria-controls="shelf" disabled>
+            <button id="surprise" aria-haspopup="dialog">
+              <svg aria-hidden="true"><use href="#shuffle" /></svg
+              ><span data-en="Surprise me">随机抽一款</span>
+            </button>
+            <button
+              class="round back"
+              aria-label="上一组"
+              data-en-label="Previous games"
+              aria-controls="shelf"
+              disabled
+            >
               <svg aria-hidden="true"><use href="#chevron" /></svg>
             </button>
-            <button aria-label="下一组" data-en-label="Next games" aria-controls="shelf">
+            <button
+              class="round forward"
+              aria-label="下一组"
+              data-en-label="Next games"
+              aria-controls="shelf"
+            >
               <svg aria-hidden="true"><use href="#chevron" /></svg>
             </button>
           </div>
         </div>
-        <ul class="shelf" id="shelf" tabindex="0" aria-labelledby="soon-title">
-          <li>
-            <div class="cover">
-              <img loading="lazy" src="art/pets.webp" alt="" width="720" height="480" />
-              <span class="soon"
-                ><svg aria-hidden="true"><use href="#watch" /></svg
-                ><span data-en="Coming soon">即将推出</span></span
-              >
+        <ul class="shelf" id="shelf" aria-labelledby="soon-title"></ul>
+        <div class="pages" role="group" aria-label="预告翻页" data-en-label="Upcoming pages"></div>
+      </section>
+      <section id="platforms" aria-labelledby="platform-title">
+        <div class="wrap board">
+          <div class="board-heading">
+            <h2 id="platform-title">
+              <svg aria-hidden="true"><use href="#megaphone" /></svg><span data-en="Platforms">平台进度</span>
+            </h2>
+            <label class="game-picker">
+              <img src="art/orange-icon.webp" alt="" width="40" height="40" />
+              <select id="platform-game" aria-label="选择要查看的游戏" data-en-label="Choose a game"></select
+              ><svg aria-hidden="true"><use href="#down" /></svg>
+            </label>
+            <div class="board-picture">
+              <img loading="lazy" src="art/orange.webp" alt="" width="2079" height="756" />
+              <button class="round board-prev back" aria-label="上一款游戏" data-en-label="Previous game">
+                <svg aria-hidden="true"><use href="#chevron" /></svg>
+              </button>
+              <button class="round board-next forward" aria-label="下一款游戏" data-en-label="Next game">
+                <svg aria-hidden="true"><use href="#chevron" /></svg>
+              </button>
             </div>
-            <h3 data-en="Star Pets">星阵萌宠</h3>
-          </li>
-          <li>
-            <div class="cover">
-              <img loading="lazy" src="art/gomoku.webp" alt="" width="720" height="480" />
-              <span class="soon"
-                ><svg aria-hidden="true"><use href="#watch" /></svg
-                ><span data-en="Coming soon">即将推出</span></span
-              >
-            </div>
-            <h3 data-en="Orange’s Five in a Row">小橘五子烧</h3>
-          </li>
-          <li>
-            <div class="cover">
-              <img loading="lazy" src="art/sword.webp" alt="" width="720" height="480" />
-              <span class="soon"
-                ><svg aria-hidden="true"><use href="#watch" /></svg
-                ><span data-en="Coming soon">即将推出</span></span
-              >
-            </div>
-            <h3 data-en="Sword of the Nine Skies">剑斩九霄</h3>
-          </li>
-          <li>
-            <div class="cover">
-              <img loading="lazy" src="art/farm.webp" alt="" width="720" height="480" />
-              <span class="soon"
-                ><svg aria-hidden="true"><use href="#watch" /></svg
-                ><span data-en="Coming soon">即将推出</span></span
-              >
-            </div>
-            <h3 data-en="Farm Together Mini">一起农场</h3>
-          </li>
-          <li>
-            <div class="cover">
-              <img loading="lazy" src="art/army.webp" alt="" width="720" height="480" />
-              <span class="soon"
-                ><svg aria-hidden="true"><use href="#watch" /></svg
-                ><span data-en="Coming soon">即将推出</span></span
-              >
-            </div>
-            <h3 data-en="Less Is More">人多不一定好</h3>
-          </li>
-          <li>
-            <div class="cover">
-              <img loading="lazy" src="art/tank.webp" alt="" width="720" height="480" />
-              <span class="soon"
-                ><svg aria-hidden="true"><use href="#watch" /></svg
-                ><span data-en="Coming soon">即将推出</span></span
-              >
-            </div>
-            <h3 data-en="Battle Rigs">百变战车</h3>
-          </li>
-          <li>
-            <div class="cover">
-              <img loading="lazy" src="art/jelly.webp" alt="" width="720" height="480" />
-              <span class="soon"
-                ><svg aria-hidden="true"><use href="#watch" /></svg
-                ><span data-en="Coming soon">即将推出</span></span
-              >
-            </div>
-            <h3 data-en="Monster Ammo">怪物都是我的子弹</h3>
-          </li>
-        </ul>
+          </div>
+          <div class="paper" aria-live="polite">
+            <ul class="release-list"></ul>
+            <p class="unknown"></p>
+          </div>
+        </div>
       </section>
     </main>
     <footer class="wrap">
@@ -305,7 +399,7 @@
       </button>
       <span class="feedback" role="status"></span>
     </footer>
-    <dialog aria-labelledby="greeting">
+    <dialog id="intro" aria-labelledby="greeting">
       <form method="dialog">
         <button aria-label="关闭" data-en-label="Close" autofocus>
           <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -322,14 +416,105 @@
       <img src="art/pad.svg" width="70" height="57" alt="" />
       <h2 id="greeting" data-en="Hi, I’m Anson!">你好，我是 Anson！</h2>
       <p
-        data-en="I make the games here, from a night market for a hungry cat to a mine that needs defending. Search for 小橘烤串 or 深岩守望 in WeChat Mini Games."
+        data-en="I make the games here, from a night market for a hungry cat to a mine that needs defending. Browse Platforms to see where each game is available."
       >
-        这里收藏了我做的小游戏，从小橘的夜市摊到深岩的地下矿井。在微信小游戏里搜“小橘烤串”或“深岩守望”，就能找到它们。
+        这里收藏了我做的小游戏，从小橘的夜市摊到深岩的地下矿井。想知道哪款已经能玩了？在「平台进度」里选一款看看吧。
       </p>
       <button class="email" aria-label="复制邮箱 anson@eocean.email" data-en-label="Copy anson@eocean.email">
         anson@eocean.email<svg aria-hidden="true"><use href="#copy" /></svg>
       </button>
       <span class="feedback" role="status"></span>
+    </dialog>
+
+    <dialog id="guide" aria-labelledby="guide-title">
+      <button class="close round" aria-label="关闭" data-en-label="Close" autofocus>
+        <svg aria-hidden="true"><use href="#close" /></svg>
+      </button>
+      <div class="walkthrough">
+        <div class="phone">
+          <img class="capture" alt="" />
+          <div class="pins" id="pins"></div>
+        </div>
+        <div class="notes">
+          <h2 id="guide-title" data-en="In-game view">实机画面</h2>
+          <div
+            class="note-games"
+            role="group"
+            aria-label="选择实机画面"
+            data-en-label="Choose screenshot"
+          ></div>
+          <div class="capture-tools">
+            <p class="caption"></p>
+            <button id="toggle-pins" aria-controls="pins"></button>
+          </div>
+          <div class="tip" aria-live="polite">
+            <h3></h3>
+            <p></p>
+          </div>
+          <div class="tip-turn">
+            <button class="round back" aria-label="上一个看点" data-en-label="Previous detail">
+              <svg aria-hidden="true"><use href="#chevron" /></svg>
+            </button>
+            <span class="tip-index"></span>
+            <button class="next-note">
+              <span data-en="Next detail">下一个看点</span><svg aria-hidden="true"><use href="#arrow" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+    <dialog id="album" aria-labelledby="poster-title">
+      <button class="close round" aria-label="关闭" data-en-label="Close" autofocus>
+        <svg aria-hidden="true"><use href="#close" /></svg>
+      </button>
+      <div class="postcard">
+        <div class="print">
+          <img class="poster" alt="" draggable="false" />
+          <span class="soon"
+            ><svg aria-hidden="true"><use href="#watch" /></svg
+            ><span data-en="Coming soon">即将推出</span></span
+          >
+        </div>
+        <div class="poster-info">
+          <div aria-live="polite">
+            <h2 id="poster-title"></h2>
+            <button class="show-platform">
+              <span></span><svg aria-hidden="true"><use href="#chevron" /></svg>
+            </button>
+          </div>
+          <button class="save">
+            <svg aria-hidden="true"><use href="#heart" /></svg><span></span>
+          </button>
+        </div>
+        <div class="turn">
+          <button class="round back" aria-label="上一张" data-en-label="Previous poster">
+            <svg aria-hidden="true"><use href="#chevron" /></svg>
+          </button>
+          <span class="position"></span>
+          <button class="round forward" aria-label="下一张" data-en-label="Next poster">
+            <svg aria-hidden="true"><use href="#chevron" /></svg>
+          </button>
+        </div>
+      </div>
+    </dialog>
+    <dialog id="saved" aria-labelledby="saved-title">
+      <button class="close round" aria-label="关闭" data-en-label="Close" autofocus>
+        <svg aria-hidden="true"><use href="#close" /></svg>
+      </button>
+      <h2 id="saved-title">
+        <svg aria-hidden="true"><use href="#heart" /></svg><span data-en="My wishlist">想玩清单</span>
+      </h2>
+      <p class="storage-note" data-en="Saved in this browser only.">清单只保存在当前浏览器。</p>
+      <ul class="saved-list"></ul>
+      <div class="empty">
+        <img src="art/pad.svg" alt="" width="74" height="61" />
+        <p data-en="Tap the heart on a preview to save it here.">
+          点一下预告里的爱心，把想玩的游戏收在这里。
+        </p>
+        <button class="next-note" data-go="upcoming">
+          <span data-en="Browse previews">去看新作</span><svg aria-hidden="true"><use href="#arrow" /></svg>
+        </button>
+      </div>
     </dialog>
   </body>
 </html>

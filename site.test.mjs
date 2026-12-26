@@ -2,47 +2,139 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import { execFileSync } from "node:child_process";
+import { runInNewContext } from "node:vm";
 
 execFileSync(process.execPath, ["build.mjs"]);
 const html = readFileSync("dist/index.html", "utf8");
+const app = readFileSync("dist/app.js", "utf8");
+const catalog = readFileSync("dist/collection.js", "utf8");
+const { games, platforms, stages } = runInNewContext(catalog + "\n;({games,platforms,stages})");
+const ids = Object.keys(games);
+const featured = ids.filter((id) => games[id].shot);
+const upcoming = ids.filter((id) => !games[id].shot);
 const assets = new Set([...html.matchAll(/(?:href|src)="(art\/[^"]+)"/g)].map((match) => match[1]));
+for (const id of ids) {
+  assets.add("art/" + id + ".webp");
+  if (games[id].shot) assets.add(games[id].shot.src);
+}
 
-test("Only the two featured games have descriptions and platform information", () => {
+function bilingual(pair) {
+  assert.ok(Array.isArray(pair));
+  assert.equal(pair.length, 2);
+  for (const text of pair) assert.ok(typeof text === "string" && text.trim().length > 0);
+}
+
+test("Two featured games have local, annotated in-game photos", () => {
+  assert.deepEqual(featured, ["orange", "rock"]);
   assert.equal(html.match(/<article\b/g).length, 2);
-  for (const id of ["orange", "rock"]) {
-    assert.ok(html.includes(`id="${id}"`));
-    assert.ok(html.includes(`aria-controls="${id}"`));
-    assert.ok(assets.has(`art/${id}.webp`));
-    assert.ok(assets.has(`art/${id}-icon.webp`));
+  for (const id of featured) {
+    const { shot, reactions, releases } = games[id];
+    assert.ok(html.includes('id="' + id + '"'));
+    assert.ok(html.includes('aria-controls="' + id + '"'));
+    assert.ok(assets.has("art/" + id + "-icon.webp"));
+    assert.ok(assets.has("art/" + id + "-title.svg"));
+    assert.ok(Object.keys(releases).length > 0);
+    assert.equal(shot.src, "art/" + id + "-scene.webp");
+    const image = readFileSync("dist/" + shot.src);
+    // Verify the dimensions of the lossy WebP captures used for pin placement.
+    assert.equal(image.toString("ascii", 12, 16), "VP8 ");
+    assert.equal(image.readUInt16LE(26) & 0x3fff, shot.width);
+    assert.equal(image.readUInt16LE(28) & 0x3fff, shot.height);
+    bilingual(shot.caption);
+    for (const response of reactions) bilingual(response);
+    assert.equal(shot.notes.length, 3);
+    for (const note of shot.notes) {
+      assert.ok(note.x > 0 && note.x < 100 && note.y > 0 && note.y < 100);
+      bilingual(note.label);
+      bilingual(note.tip);
+    }
   }
-  for (const text of ["小橘烤串", "深岩守望", "微信小游戏", "Google Play", "即将上架"])
-    assert.ok(html.includes(text));
 });
 
-test("Each upcoming game has a title, one illustration and a status", () => {
-  const covers = [...html.matchAll(/<li>([\s\S]+?)<\/li>/g)];
-  assert.equal(covers.length, 7);
-  for (const [, item] of covers) {
-    assert.equal(item.match(/<img\b/g).length, 1);
-    assert.match(item, /即将推出/);
-    assert.match(item, /<h3\b/);
-    assert.doesNotMatch(item, /<(?:p|a|button)\b/);
+test("Eight upcoming games reuse a single cover and have bilingual titles", () => {
+  assert.equal(upcoming.length, 8);
+  for (const id of ids) bilingual(games[id].title);
+  for (const id of upcoming) {
+    const images = [...assets].filter(
+      (file) => file.startsWith("art/" + id + "-") || file === "art/" + id + ".webp",
+    );
+    assert.deepEqual(images, ["art/" + id + ".webp"]);
+    assert.ok(Object.values(games[id].releases).every((row) => row.stage !== "live"));
+  }
+  assert.match(html, /即将推出/);
+  assert.match(app, /Coming soon/);
+});
+
+test("Each release refers to a known platform and has a valid status", () => {
+  for (const [key, label] of Object.entries(platforms)) {
+    bilingual(label);
+    assert.ok(html.includes('id="' + key + '"'));
+  }
+  for (const game of Object.values(games)) {
+    for (const [key, row] of Object.entries(game.releases)) {
+      assert.ok(Object.hasOwn(platforms, key));
+      bilingual(stages[row.stage]);
+      if (row.details) bilingual(row.details);
+      else assert.ok(key === "wx" && row.stage === "developing");
+      assert.equal(Boolean(row.address), row.stage === "live");
+    }
   }
 });
 
-test("The site is self-contained and displays contact information", () => {
-  assert.doesNotMatch(html, /<(?:a|iframe)\b|(?:src|href)="(?:https?:|\/\/)|亿澳芯科技|mailto:/i);
+test("Only the public TapTap Play community edition is live, not WeChat or Android", () => {
+  const release = games.orange.releases;
+  assert.equal(release.tap.stage, "live");
+  assert.equal(release.tap.address, "https://play.taptap.com/p/5apcj5-ginger-s-skewer-shop");
+  assert.equal(release.wx.stage, "submitted");
+  assert.equal(release.android.stage, "preparing");
+  assert.equal(release.douyin.stage, "preparing");
+  assert.deepEqual(Object.keys(games.rock.releases), ["wx"]);
+  assert.equal(games.rock.releases.wx.stage, "preview");
+  assert.equal(games.pot.releases.tap.stage, "developing");
+  assert.equal(
+    Object.values(games)
+      .flatMap((game) => Object.values(game.releases))
+      .filter((row) => row.stage === "live").length,
+    1,
+  );
+});
+
+test("All label and control targets exist and UI IDs are unique", () => {
+  const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map((match) => match[1]);
+  assert.equal(ids.length, new Set(ids).size);
+  for (const attr of html.matchAll(/(?:aria-controls|aria-labelledby)="(.*?)"/g)) {
+    assert.ok(ids.includes(attr[1]), attr[1]);
+  }
+  for (const id of [
+    "guide",
+    "toggle-pins",
+    "greet",
+    "album",
+    "wishlist",
+    "saved",
+    "surprise",
+    "platform-game",
+    "menu-toggle",
+    "intro",
+  ])
+    assert.ok(ids.includes(id), id);
+  assert.match(html, /<script src="collection.js" defer><\/script>\s*<script src="app.js" defer><\/script>/);
+});
+
+test("The site is self-contained and shows Anson's address without outbound navigation", () => {
+  assert.doesNotMatch(
+    html + app,
+    /<(?:a|iframe)\b|(?:src|href)="(?:https?:|\/\/)|亿澳芯科技|mailto:|window\.open\(|location\.(?:href|assign|replace)/i,
+  );
   assert.match(html, /Anson/);
   assert.equal(html.match(/>\s*anson@eocean\.email\s*</g).length, 2);
-  for (const attr of html.matchAll(/(?:aria-controls|aria-labelledby)="(.*?)"/g)) {
-    assert.ok(html.includes('id="' + attr[1] + '"'));
-  }
 });
 
 test("The production bundle includes exactly the referenced public files", () => {
-  assert.deepEqual(readdirSync("dist").sort(), ["app.js", "art", "index.html", "site.css"]);
+  const sources = ["app.js", "collection.js", "index.html", "site.css"];
+  assert.deepEqual(readdirSync("dist").sort(), [...sources, "art"].sort());
   assert.deepEqual(readdirSync("dist/art").sort(), [...assets].map((file) => file.slice(4)).sort());
-  for (const path of [...assets, "app.js", "index.html", "site.css"]) {
+  for (const path of [...assets, ...sources]) {
     const data = readFileSync("dist/" + path);
     assert.deepEqual(data, readFileSync(path));
     if (path.endsWith(".webp")) assert.equal(data.toString("ascii", 8, 12), "WEBP");
