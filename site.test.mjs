@@ -166,12 +166,37 @@ test("Assets stay local and the email contact remains available", () => {
 
 test("The production bundle includes exactly the referenced public files", () => {
   const sources = ["app.js", "collection.js", "index.html", "site.css"];
-  assert.deepEqual(readdirSync("dist").sort(), [...sources, "art"].sort());
+  assert.deepEqual(readdirSync("dist").sort(), [...sources, "art", "privacy"].sort());
+  assert.deepEqual(readdirSync("dist/privacy").sort(), ["language.js", "orange-skewers.html", "policy.css"]);
   assert.deepEqual(readdirSync("dist/art").sort(), [...assets].map((file) => file.slice(4)).sort());
   for (const path of [...assets, ...sources]) {
     const data = readFileSync("dist/" + path);
     if (path !== "index.html") assert.deepEqual(data, readFileSync(path));
     if (path.endsWith(".webp")) assert.equal(data.toString("ascii", 8, 12), "WEBP");
     if (path.endsWith(".svg")) assert.match(data.toString(), /^<svg\b/);
+  }
+});
+
+test("Orange Skewers privacy policy includes all locales as static text with working anchors", () => {
+  const policy = JSON.parse(readFileSync("privacy/orange-skewers.json", "utf8"));
+  const page = readFileSync("dist/privacy/orange-skewers.html", "utf8");
+  assert.match(policy.email, /^[^\s@]+@[^\s@]+\.[^\s@]+$/);
+  assert.equal(Object.keys(policy.texts).length, 7);
+  assert.equal(page.match(/<article /g).length, 7);
+  assert.equal(page.split("mailto:" + policy.email).length, 8);
+  for (const [lang, copy] of Object.entries(policy.texts)) {
+    assert.ok(page.includes('id="' + lang + '" lang="' + lang + '"'));
+    assert.ok(page.includes(copy.title));
+    assert.ok(page.includes(copy.app));
+    assert.equal(copy.sections.length, 6);
+    assert.ok(copy.sections.flat().every(line => line.length));
+  }
+  for (const anchor of page.matchAll(/href="#([^"]+)"/g)) {
+    assert.ok(page.includes('id="' + anchor[1] + '"'));
+  }
+  assert.doesNotMatch(page, /<iframe|<form|<script[^>]+https:|\[支持邮箱\]|\[日期\]|草稿/);
+  for (const name of ["language.js", "policy.css"]) {
+    const content = readFileSync("dist/privacy/" + name);
+    assert.ok(page.includes(name + "?v=" + createHash("sha256").update(content).digest("hex").slice(0,12)));
   }
 });

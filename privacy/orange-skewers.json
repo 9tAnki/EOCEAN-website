@@ -1,0 +1,295 @@
+{
+  "developer": "OrangePaw Studio",
+  "email": "anson@eocean.email",
+  "updated": "2026-12-28",
+  "url": "https://www.eoceantech.cn/privacy/orange-skewers.html",
+  "texts": {
+    "zh-CN": {
+      "label": "简体中文",
+      "app": "小橘烤串",
+      "title": "隐私政策",
+      "date": "更新于 2026 年 12 月 28 日",
+      "online": "查看网页版",
+      "back": "返回",
+      "more": "相关说明",
+      "contact": "隐私联系邮箱",
+      "sections": [
+        [
+          "本政策适用于谁",
+          "OrangePaw Studio 提供《小橘烤串》Android 内测版。你可以离线闯关，无需注册游戏账号。本版未启用 Google Play 游戏登录、在线排行榜和云存档。"
+        ],
+        [
+          "保存在手机上的数据",
+          "为了让你接着玩，游戏在设备上保存关卡、订单、金币、道具、奖励次数、成就、装扮和偏好设置。我们没有把这些存档上传到自有服务器。",
+          "在“暂停营业”中选择“清除本机存档”，按两次提示确认，可删除当前存档。语言偏好单独保留。如需清除包括语言在内的所有本地数据，请在 Android 设置中清除应用存储空间或卸载游戏。未备份的进度无法找回。"
+        ],
+        [
+          "测试广告与隐私选择",
+          "本版使用 Google AdMob 测试广告。你可以选择观看激励视频。即使不看视频，选好语言后或再次启动时，Google 的用户消息平台也可能联网检查隐私选择。只有在该平台允许请求广告时，游戏才会初始化广告服务。",
+          "Google 的 SDK 可能收集和共享 IP 地址及据此估算的大致位置、广告 ID、应用组 ID、适用的设备和账号标识符、启动和点按记录、视频观看情况及崩溃和性能诊断数据，用于广告投放和衡量、分析及防范欺诈。广告 SDK 使用 TLS 加密传输。实际处理取决于地区、设备和隐私设置。",
+          "在“暂停营业 → 账号与云存档 → 隐私与广告 → 广告隐私选项”中，可以查看或调整 Google 在你所在地区提供的选择。你也可通过 Android 系统设置管理广告 ID。"
+        ],
+        [
+          "主动分享",
+          "点分享会打开 Android 系统分享面板，内容包括游戏名和当前关卡。由你选择接收应用和收件人。游戏不读取通讯录。发送后，所选服务按其隐私政策处理信息。"
+        ],
+        [
+          "保存期限与第三方服务",
+          "本机数据保留至你删除或覆盖。Google 按其隐私政策和保留规则处理 SDK 数据，可能在你所在地区以外处理数据。清除游戏存档不会删除 Google 保存的数据。我们不出售玩家的个人信息。",
+          "通过浏览器访问本政策时，网站托管和安全服务商 Vercel、Cloudflare 可能为传送页面、保障安全和诊断问题处理 IP 地址、浏览器及请求记录。阅读游戏内的离线政策无需访问网站。"
+        ],
+        [
+          "联系我们与行使权利",
+          "如需查询、更正、删除数据、撤回同意或提出异议，请用下方邮箱联系。家长或监护人也可以代为联系。请说明游戏名和请求内容，不要发送密码、验证码或身份证件。",
+          "我们会按适用法律核实并处理请求。联系邮件仅用于回复、处理问题及履行法定义务，保留期限以这些目的所需为限。政策变化会在此页更新并注明日期。"
+        ]
+      ]
+    },
+    "zh-TW": {
+      "label": "繁體中文",
+      "app": "小橘烤串",
+      "title": "隱私權政策",
+      "date": "更新於 2026 年 12 月 28 日",
+      "online": "查看網頁版",
+      "back": "返回",
+      "more": "相關說明",
+      "contact": "隱私聯絡信箱",
+      "sections": [
+        [
+          "適用範圍",
+          "OrangePaw Studio 提供《小橘烤串》Android 內部測試版。你可以離線遊玩，不必註冊遊戲帳號。本版尚未啟用 Google Play 遊戲登入、線上排行榜或雲端存檔。"
+        ],
+        [
+          "裝置上的資料",
+          "為了讓你繼續遊玩，遊戲會在裝置儲存關卡、訂單、金幣、道具、獎勵次數、成就、裝扮及偏好設定。我們不會將這些存檔上傳到自己的伺服器。",
+          "在「暫停營業」中選擇「清除本機存檔」並確認兩次，可刪除目前存檔。語言偏好會另外保留。若要清除含語言在內的所有本機資料，請在 Android 設定中清除應用程式儲存空間或解除安裝。沒有備份的進度將無法復原。"
+        ],
+        [
+          "測試廣告與隱私選項",
+          "本版使用 Google AdMob 測試廣告，你可自行選擇是否觀看獎勵影片。即使未觀看，選擇語言後或再次啟動時，Google 的使用者訊息平台也可能連線查詢隱私選項。只有在平台允許要求廣告時，遊戲才會初始化廣告服務。",
+          "Google SDK 可能收集並分享 IP 位址與據此推估的大概位置、廣告 ID、應用程式組 ID、適用的裝置及帳號識別碼、啟動、輕觸及觀看影片的紀錄，以及當機和效能診斷資料，用於投放與衡量廣告、分析及防範詐欺。廣告 SDK 透過 TLS 加密傳輸。實際處理方式依地區、裝置和隱私設定而定。",
+          "前往「暫停營業 → 帳號與雲端存檔 → 隱私與廣告 → 廣告隱私設定」，即可查看或調整 Google 在當地提供的選項。你也可以在 Android 設定中管理廣告 ID。"
+        ],
+        [
+          "分享",
+          "點選分享會開啟 Android 分享面板，內容包含遊戲名稱和目前關卡。接收的應用程式和對象由你選擇。遊戲不會讀取通訊錄。送出後，接收服務依其隱私權政策處理資料。"
+        ],
+        [
+          "保存期限與第三方服務",
+          "本機資料會保留到你刪除或覆寫。Google 依其隱私權政策及保存規則處理 SDK 資料，處理地點可能在你所在地區以外。清除存檔不會刪除 Google 保留的資料。我們不出售玩家的個人資料。",
+          "用瀏覽器開啟本政策時，網站代管及安全服務商 Vercel 和 Cloudflare 可能為了傳送網頁、維護安全和排除問題處理 IP 位址、瀏覽器資訊及請求紀錄。閱讀遊戲內的離線版本不必開啟網站。"
+        ],
+        [
+          "聯絡方式與你的權利",
+          "若要查詢、更正、刪除資料、撤回同意或提出異議，請透過下方信箱聯絡我們。父母或監護人也可代為聯絡。請提供遊戲名稱及需求，勿寄送密碼、驗證碼或身分證件。",
+          "我們會依適用法律核實並處理請求。電子郵件僅用於回覆、處理問題及履行法律義務，保留時間以達成這些目的所需為限。政策變更時，我們會在本頁更新內容及日期。"
+        ]
+      ]
+    },
+    "en": {
+      "label": "English",
+      "app": "Ginger’s Grill",
+      "title": "Privacy Policy",
+      "date": "Updated December 28, 2026",
+      "online": "View online",
+      "back": "Back",
+      "more": "Further information",
+      "contact": "Privacy contact",
+      "sections": [
+        [
+          "Who this covers",
+          "OrangePaw Studio provides this Android test version of Ginger’s Grill. You can play offline without creating a game account. Google Play Games sign-in, online leaderboards and cloud saves are disabled in this build."
+        ],
+        [
+          "What stays on your device",
+          "The game saves levels, orders, coins, items, reward counts, achievements, decorations and preferences on your device so you can resume playing. We do not send these saves to our own servers.",
+          "Choose Erase local save in the pause menu and confirm twice to delete your active save. The language preference is stored separately. To remove all local data, including the language, clear the app’s storage in Android settings or uninstall the game. Progress without a backup cannot be recovered."
+        ],
+        [
+          "Test ads and privacy choices",
+          "This build uses Google AdMob test ads. Rewarded videos are optional. Even if you never watch one, Google’s User Messaging Platform may go online to check your privacy choices after you choose a language or on later launches. The game initializes the ad service only when the platform allows ad requests.",
+          "Google SDKs may collect and share your IP address and approximate location inferred from it, advertising ID, app set ID, other applicable device and account identifiers, app launches, taps, video views, crash logs and performance diagnostics. Google uses this information to deliver and measure ads, analyze usage and prevent fraud. The ads SDK uses TLS to encrypt data in transit. Processing depends on your region, device and settings.",
+          "Open the pause menu, then Account & saves → Privacy & ads → Ad privacy options to review or change the choices that Google offers in your region. You can also manage the advertising ID in Android settings."
+        ],
+        [
+          "Sharing your progress",
+          "Share opens the Android share sheet with the game title and current level. You choose the app and recipient. The game does not read your contacts. Once you send the message, the selected service handles it under its own privacy policy."
+        ],
+        [
+          "Retention and third parties",
+          "Local data stays on your device until it is deleted or replaced. Google processes SDK data under its own privacy and retention policies and may do so outside your region. Erasing your save does not erase data held by Google. We do not sell players’ personal information.",
+          "If you visit this policy in a browser, our hosting and security providers Vercel and Cloudflare may process IP addresses, browser information and request logs to deliver and secure the page and diagnose problems. The in-game copy works offline without opening the website."
+        ],
+        [
+          "Your rights and how to reach us",
+          "Use the email below to request access, correction or deletion, withdraw consent or raise an objection. Parents or guardians may also contact us. Include the game title and what you need. Do not send passwords, verification codes or identity documents.",
+          "We verify and handle requests under applicable law. We use correspondence only to respond, resolve issues and meet legal obligations, and retain it only as long as those purposes require. We will post changes here with an updated date."
+        ]
+      ]
+    },
+    "fr": {
+      "label": "Français",
+      "app": "Le gril de Rouky",
+      "title": "Politique de confidentialité",
+      "date": "Mise à jour le 28 décembre 2026",
+      "online": "Consulter en ligne",
+      "back": "Retour",
+      "more": "Pour en savoir plus",
+      "contact": "Contact pour la confidentialité",
+      "sections": [
+        [
+          "Version concernée",
+          "OrangePaw Studio propose cette version de test Android du jeu Le gril de Rouky. Tu peux jouer hors ligne sans créer de compte. La connexion à Google Play Jeux, les classements en ligne et la sauvegarde dans le cloud sont désactivés dans cette version."
+        ],
+        [
+          "Sur ton appareil",
+          "Le jeu enregistre tes niveaux, commandes, pièces, objets, récompenses, succès, décorations et préférences sur ton appareil pour te permettre de reprendre ta partie. Nous ne transférons pas ces sauvegardes sur nos serveurs.",
+          "Dans le menu de pause, choisis « Effacer la partie » et confirme deux fois pour supprimer la sauvegarde active. La langue est conservée séparément. Pour tout supprimer, efface les données de l’application dans les paramètres Android ou désinstalle le jeu. Les progrès sans copie de sauvegarde sont irrécupérables."
+        ],
+        [
+          "Annonces de test et confidentialité",
+          "Cette version utilise des annonces de test Google AdMob. Les vidéos avec récompense sont facultatives. Même si tu ne les regardes pas, la plateforme de messagerie utilisateur de Google peut se connecter pour vérifier tes choix après la sélection de la langue ou lors des lancements suivants. Le jeu ne lance le service publicitaire que lorsque la plateforme autorise les demandes d’annonces.",
+          "Les SDK Google peuvent recueillir et partager l’adresse IP, la position approximative qui en découle, l’identifiant publicitaire, l’identifiant du groupe d’applications, les identifiants d’appareil ou de compte concernés, les ouvertures du jeu, les interactions, les vidéos vues et des données de diagnostic sur les plantages et les performances. Ces données servent à diffuser les annonces, à mesurer leurs résultats, à analyser les usages et à prévenir la fraude. Le SDK publicitaire chiffre les transmissions via TLS. Le traitement dépend du pays, de l’appareil et des réglages.",
+          "Dans le menu de pause, ouvre « Compte et parties », puis « Confidentialité et pubs » et « Confidentialité des pubs » pour consulter ou modifier les choix proposés par Google dans ta région. Tu peux gérer ton identifiant publicitaire dans les paramètres Android."
+        ],
+        [
+          "Partager ta progression",
+          "Le bouton de partage ouvre le menu Android avec le titre du jeu et le niveau atteint. Tu choisis l’application et le destinataire. Le jeu ne lit pas tes contacts. Après l’envoi, le service choisi applique sa propre politique de confidentialité."
+        ],
+        [
+          "Conservation et prestataires",
+          "Les données locales restent sur ton appareil jusqu’à leur suppression ou remplacement. Google traite les données de ses SDK selon ses règles de confidentialité et de conservation, parfois en dehors de ta région. Effacer ta partie ne supprime pas les données détenues par Google. Nous ne vendons pas tes données personnelles.",
+          "Si tu lis cette page dans un navigateur, nos prestataires d’hébergement et de sécurité Vercel et Cloudflare peuvent traiter l’adresse IP, des informations sur le navigateur et les journaux de requêtes pour afficher et sécuriser la page ou diagnostiquer un problème. Le texte dans le jeu se consulte hors ligne."
+        ],
+        [
+          "Tes droits et notre adresse",
+          "Écris à l’adresse ci-dessous pour demander l’accès à tes données, leur rectification ou leur suppression, retirer ton consentement ou t’opposer à un traitement. Un parent ou responsable légal peut aussi nous écrire. Indique le jeu et ta demande sans envoyer de mot de passe, de code de vérification ni de pièce d’identité.",
+          "Nous vérifions et traitons les demandes selon le droit applicable. Nous conservons les échanges uniquement le temps de répondre, de résoudre le problème et de respecter nos obligations légales. Les modifications de cette politique seront datées et publiées ici."
+        ]
+      ]
+    },
+    "ja": {
+      "label": "日本語",
+      "app": "ミカンの串焼き屋",
+      "title": "プライバシーポリシー",
+      "date": "更新日 2026年12月28日",
+      "online": "ウェブ版を開く",
+      "back": "戻る",
+      "more": "関連情報",
+      "contact": "プライバシーに関するお問い合わせ",
+      "sections": [
+        [
+          "対象となるゲーム",
+          "OrangePaw Studio が提供する Android テスト版『ミカンの串焼き屋』が対象です。ゲーム専用アカウントは不要で、オフラインで遊べます。この版では Google Play ゲームへのログイン、オンラインランキング、クラウドセーブは無効です。"
+        ],
+        [
+          "端末に保存するデータ",
+          "ゲームを続きから遊べるように、ステージ、注文、コイン、アイテム、報酬の獲得回数、実績、着せ替え、設定を端末に保存します。これらのセーブデータを当スタジオのサーバーに送信することはありません。",
+          "一時停止メニューで「端末のデータ削除」を選び、2 回確認すると、現在のセーブデータが削除されます。言語設定は別に保存されます。すべての端末内データを削除するには、Android の設定でアプリのストレージを消去するか、ゲームをアンインストールしてください。バックアップのない進行状況は復元できません。"
+        ],
+        [
+          "テスト広告とプライバシー設定",
+          "この版では Google AdMob のテスト広告を使用します。報酬動画の視聴は任意です。視聴しなくても、言語選択後や次回以降の起動時に、Google のユーザー メッセージング プラットフォームが通信して設定を確認する場合があります。広告リクエストが許可された場合に限り、広告サービスを初期化します。",
+          "Google の SDK は、IP アドレスとそこから推定されるおおよその位置、広告 ID、アプリセット ID、該当する端末やアカウントの識別子、起動、タップ、動画視聴の記録、クラッシュやパフォーマンスに関する診断情報を収集・共有することがあります。目的は広告配信、効果測定、利用状況の分析、不正防止です。広告 SDK は TLS で通信を暗号化します。処理内容は地域、端末、設定によって異なります。",
+          "一時停止メニューの「アカウントとセーブ」から「プライバシーと広告」→「広告のプライバシー設定」を開くと、お住まいの地域で Google が提供する選択肢を確認・変更できます。広告 ID は Android の設定でも管理できます。"
+        ],
+        [
+          "共有する場合",
+          "共有ボタンを押すと、ゲーム名と現在のステージが入った Android の共有画面が開きます。アプリと送信先はご自身で選べます。ゲームは連絡先を読み取りません。送信後は選んだサービスのプライバシーポリシーが適用されます。"
+        ],
+        [
+          "保存期間と外部サービス",
+          "端末内のデータは削除または上書きするまで残ります。Google は独自のプライバシーと保存期間の規定に従って SDK のデータを処理します。お住まいの地域外で処理する場合もあります。セーブデータを削除しても Google が保有するデータは削除されません。当スタジオはプレイヤーの個人情報を販売しません。",
+          "ブラウザでこのページを開いた場合、ホスティングとセキュリティを担当する Vercel と Cloudflare が、ページ配信、安全確保、障害対応のために IP アドレス、ブラウザ情報、リクエストログを処理する場合があります。ゲーム内の本文はオフラインで読めます。"
+        ],
+        [
+          "権利とお問い合わせ",
+          "データの開示、訂正、削除、同意の撤回、異議申し立ては下記のメールアドレスで受け付けます。保護者からもお問い合わせいただけます。ゲーム名とご用件をお知らせください。パスワード、認証コード、身分証明書は送らないでください。",
+          "適用される法令に従って内容を確認し対応します。メールは回答、問題解決、法令上の義務を果たすために必要な期間に限って保管します。本方針の変更時には、このページの内容と更新日を改めます。"
+        ]
+      ]
+    },
+    "ko": {
+      "label": "한국어",
+      "app": "치즈냥의 꼬치 가게",
+      "title": "개인정보 처리방침",
+      "date": "2026년 12월 28일 업데이트",
+      "online": "웹에서 보기",
+      "back": "뒤로",
+      "more": "관련 정보",
+      "contact": "개인정보 문의",
+      "sections": [
+        [
+          "적용 범위",
+          "이 방침은 OrangePaw Studio에서 제공하는 「치즈냥의 꼬치 가게」 Android 테스트 버전에 적용됩니다. 게임 계정 없이 오프라인으로 플레이할 수 있습니다. 이 버전에서는 Google Play 게임 로그인, 온라인 순위표, 클라우드 저장 기능을 사용하지 않습니다."
+        ],
+        [
+          "기기에 저장되는 정보",
+          "이어서 플레이할 수 있도록 스테이지, 주문, 코인, 아이템, 보상 횟수, 업적, 꾸미기와 환경설정을 기기에 저장합니다. 이 저장 기록을 당사 서버에 업로드하지 않습니다.",
+          "일시 정지 메뉴에서 「기기 저장 삭제」를 선택하고 두 번 확인하면 현재 저장 기록이 삭제됩니다. 언어 설정은 별도로 남습니다. 언어를 포함한 모든 기기 데이터를 지우려면 Android 설정에서 앱 저장공간을 삭제하거나 게임을 제거하세요. 백업하지 않은 진행 상황은 복구할 수 없습니다."
+        ],
+        [
+          "테스트 광고와 개인정보 선택",
+          "이 버전은 Google AdMob 테스트 광고를 사용합니다. 보상형 동영상 시청은 선택 사항입니다. 시청하지 않아도 처음 언어를 선택한 뒤 또는 다음 실행 시 Google 사용자 메시지 플랫폼이 네트워크에 연결해 개인정보 선택을 확인할 수 있습니다. 플랫폼이 광고 요청을 허용할 때만 광고 서비스를 초기화합니다.",
+          "Google SDK는 IP 주소와 이를 바탕으로 추정한 대략적인 위치, 광고 ID, 앱 세트 ID, 해당되는 기기 및 계정 식별자, 앱 실행과 탭, 동영상 시청 기록, 비정상 종료 및 성능 진단 정보를 수집하고 공유할 수 있습니다. 광고 제공과 효과 측정, 이용 분석, 부정행위 방지에 쓰입니다. 광고 SDK는 전송 데이터를 TLS로 암호화합니다. 처리 방식은 지역, 기기 및 설정에 따라 달라집니다.",
+          "일시 정지 메뉴에서 「계정 및 저장」 → 「개인정보 및 광고」 → 「광고 개인정보 설정」을 열어 Google이 지역별로 제공하는 선택 사항을 확인하거나 변경할 수 있습니다. Android 설정에서도 광고 ID를 관리할 수 있습니다."
+        ],
+        [
+          "진행 상황 공유",
+          "공유를 누르면 게임 이름과 현재 스테이지가 담긴 Android 공유 화면이 열립니다. 앱과 수신자는 직접 선택합니다. 게임은 연락처를 읽지 않습니다. 전송 후에는 선택한 서비스의 개인정보 처리방침이 적용됩니다."
+        ],
+        [
+          "보관 기간 및 외부 서비스",
+          "기기 데이터는 삭제하거나 덮어쓸 때까지 보관합니다. Google은 자체 개인정보 처리방침 및 보관 규정에 따라 SDK 데이터를 처리하며, 거주 지역 밖에서 처리할 수 있습니다. 게임 기록을 삭제해도 Google이 보관하는 데이터는 삭제되지 않습니다. 당사는 플레이어의 개인정보를 판매하지 않습니다.",
+          "브라우저로 이 페이지를 열면 호스팅과 보안을 담당하는 Vercel과 Cloudflare가 페이지 전송, 보안 및 장애 진단을 위해 IP 주소, 브라우저 정보, 요청 기록을 처리할 수 있습니다. 게임 안에서는 오프라인으로 읽을 수 있습니다."
+        ],
+        [
+          "이용자의 권리 및 문의",
+          "열람, 정정, 삭제, 동의 철회 또는 이의 제기는 아래 이메일로 요청하세요. 부모나 법정대리인도 문의할 수 있습니다. 게임명과 요청 내용을 알려주시되 비밀번호, 인증 코드, 신분증은 보내지 마세요.",
+          "관련 법에 따라 요청을 확인하고 처리합니다. 이메일은 답변, 문제 해결 및 법적 의무 이행에 필요한 기간에만 보관합니다. 방침이 변경되면 이 페이지에 변경 내용과 날짜를 표시합니다."
+        ]
+      ]
+    },
+    "es": {
+      "label": "Español",
+      "app": "La parrilla de Misi",
+      "title": "Política de privacidad",
+      "date": "Actualizada el 28 de diciembre de 2026",
+      "online": "Ver en la web",
+      "back": "Volver",
+      "more": "Más información",
+      "contact": "Contacto de privacidad",
+      "sections": [
+        [
+          "A quién se aplica",
+          "OrangePaw Studio ofrece esta versión de prueba para Android de La parrilla de Misi. Puedes jugar sin conexión y sin crear una cuenta del juego. Esta versión tiene desactivados el inicio de sesión en Google Play Juegos, las clasificaciones en línea y las partidas en la nube."
+        ],
+        [
+          "Datos en tu dispositivo",
+          "Para que puedas continuar la partida, el juego guarda en tu dispositivo los niveles, pedidos, monedas, objetos, recuentos de recompensas, logros, adornos y preferencias. No enviamos esas partidas a servidores propios.",
+          "En el menú de pausa, elige «Borrar partida local» y confirma dos veces para eliminar la partida activa. Guardamos la preferencia de idioma por separado. Para borrar todos los datos locales, incluido el idioma, borra el almacenamiento de la aplicación en los ajustes de Android o desinstala el juego. El progreso sin copia de seguridad no se puede recuperar."
+        ],
+        [
+          "Anuncios de prueba y privacidad",
+          "Esta versión usa anuncios de prueba de Google AdMob. Ver vídeos con recompensa es opcional. Aunque no veas ninguno, la plataforma de mensajes de Google puede conectarse para comprobar tus preferencias tras elegir idioma o al volver a abrir el juego. El servicio de anuncios solo se inicia si la plataforma permite solicitarlos.",
+          "Los SDK de Google pueden recopilar y compartir tu dirección IP y la ubicación aproximada que se deduce de ella, el ID de publicidad, el ID de conjunto de aplicaciones, otros identificadores de dispositivo y cuenta que correspondan, las aperturas de la aplicación, los toques, las visualizaciones de vídeo y los diagnósticos de fallos y rendimiento. Google usa estos datos para mostrar y medir anuncios, analizar el uso y prevenir el fraude. El SDK de anuncios cifra las transmisiones con TLS. El tratamiento depende de la región, el dispositivo y la configuración.",
+          "En el menú de pausa, entra en «Cuenta y partidas» → «Privacidad y anuncios» → «Privacidad de anuncios» para revisar o modificar las opciones que ofrece Google en tu región. También puedes gestionar el ID de publicidad en los ajustes de Android."
+        ],
+        [
+          "Compartir tu progreso",
+          "Al pulsar Compartir, Android abre un menú con el nombre del juego y tu nivel actual. Tú eliges la aplicación y el destinatario. El juego no lee tus contactos. Una vez enviado el mensaje, el servicio elegido aplica su propia política de privacidad."
+        ],
+        [
+          "Conservación y servicios externos",
+          "Los datos locales permanecen en tu dispositivo hasta que los borres o sustituyas. Google trata los datos de sus SDK conforme a sus políticas de privacidad y conservación y puede hacerlo fuera de tu región. Borrar la partida no elimina los datos que conserva Google. No vendemos información personal de los jugadores.",
+          "Si visitas esta página desde un navegador, Vercel y Cloudflare, nuestros proveedores de alojamiento y seguridad, pueden tratar la dirección IP, información del navegador y registros de solicitudes para servir y proteger la página y diagnosticar problemas. La copia del juego se puede leer sin conexión."
+        ],
+        [
+          "Tus derechos y cómo contactarnos",
+          "Escribe al correo indicado abajo para solicitar acceso, corrección o supresión de datos, retirar tu consentimiento u oponerte al tratamiento. También pueden escribirnos los padres o tutores. Incluye el nombre del juego y tu petición. No envíes contraseñas, códigos de verificación ni documentos de identidad.",
+          "Verificamos y atendemos las solicitudes conforme a la ley aplicable. Conservamos los mensajes solo mientras sean necesarios para responder, resolver problemas y cumplir obligaciones legales. Publicaremos los cambios de esta política aquí con la fecha actualizada."
+        ]
+      ]
+    }
+  }
+}

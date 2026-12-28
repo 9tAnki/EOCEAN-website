@@ -1,0 +1,92 @@
+import { createHash } from "node:crypto";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
+
+const policy = JSON.parse(
+  await readFile(new URL("./orange-skewers.json", import.meta.url), "utf8"),
+);
+const { texts, email, url, developer, updated } = policy;
+const esc = (s) =>
+  s
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
+const languages = Object.entries(texts);
+const root = new URL("../dist/privacy/", import.meta.url);
+await mkdir(root, { recursive: true });
+async function publish(name) {
+  const data = await readFile(new URL(name, import.meta.url));
+  await writeFile(new URL(name, root), data);
+  return name + "?v=" + createHash("sha256").update(data).digest("hex").slice(0, 12);
+}
+const css = await publish("policy.css");
+const script = await publish("language.js");
+const options = languages
+  .map(([id, t]) => `<option value="${id}" lang="${id}">${esc(t.label)}</option>`)
+  .join("");
+const fallback = languages
+  .map(([id, t]) => `<a href="#${id}" lang="${id}">${esc(t.label)}</a>`)
+  .join(" · ");
+const articles = languages
+  .map(([id, t]) => {
+    const menu = t.sections
+      .map(([name], index) => `<a href="#${id}-s${index}">${esc(name)}</a>`)
+      .join("");
+    const body = t.sections
+      .map(
+        ([heading, ...lines], index) =>
+          `<section id="${id}-s${index}"><h2>${esc(heading)}</h2>${lines.map((line) => `<p>${esc(line)}</p>`).join("")}</section>`,
+      )
+      .join("\n");
+    return `<article id="${id}" lang="${id}">
+    <header>
+      <img src="/art/orange-icon.webp" alt="" width="92" height="92">
+      <div><p class="app">${esc(t.app)} <span>Android</span></p>
+      <h1>${esc(t.title)}</h1>
+      <time datetime="${updated}">${esc(t.date)}</time></div>
+    </header>
+    <div class="reading">
+      <nav aria-label="${esc(t.title)}">${menu}<a href="#${id}-contact">${esc(t.contact)}</a></nav>
+      <div class="body">
+        ${body}
+        <section class="contact" id="${id}-contact">
+          <h2>${esc(t.contact)}</h2><p><a href="mailto:${esc(email)}">${esc(email)}</a></p>
+        </section>
+        <section class="resources">
+          <h2>${esc(t.more)}</h2>
+          <ul>
+          <li><a href="https://policies.google.com/privacy?hl=${id}">Google · ${esc(t.title)}</a></li>
+          <li><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure?hl=${id}">Google AdMob · Android SDK</a></li>
+          <li><a href="https://policies.google.com/technologies/retention?hl=${id}">Google · Data retention</a></li>
+          <li><a href="https://vercel.com/legal/privacy-policy">Vercel · ${esc(t.title)}</a></li>
+          <li><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare · ${esc(t.title)}</a></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </article>`;
+  })
+  .join("\n");
+const html = `<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="OrangePaw Studio · 小橘烤串 Android 版隐私政策 · Ginger’s Grill Privacy Policy">
+  <link rel="canonical" href="${esc(url)}">
+  <link rel="icon" href="/art/orange-icon.webp">
+  <title>小橘烤串 · 隐私政策 | Ginger’s Grill Privacy Policy</title>
+  <link rel="stylesheet" href="${css}">
+  <script src="${script}" defer></script>
+</head>
+<body>
+  <div class="top"><div class="wrap">
+    <a href="/" class="brand"><svg aria-hidden="true" viewBox="0 0 32 32" width="29" height="29" fill="currentColor"><ellipse cx="16" cy="21" rx="10" ry="7"/><ellipse cx="5" cy="13" rx="3.1" ry="4.4" transform="rotate(-24 5 13)"/><ellipse cx="12" cy="7.5" rx="3.3" ry="4.8"/><ellipse cx="20.5" cy="7.5" rx="3.3" ry="4.8"/><ellipse cx="27" cy="13" rx="3.1" ry="4.4" transform="rotate(24 27 13)"/></svg>${esc(developer)}</a>
+    <select aria-label="Language · 语言" id="lang" hidden>${options}</select>
+    </div>
+  </div>
+  <main class="wrap"><noscript><div class="translations">${fallback}</div></noscript>${articles}</main>
+  <footer class="wrap">© 2026 ${esc(developer)} <span>com.littleorange.skewers</span></footer>
+</body>
+</html>\n`;
+await writeFile(new URL("orange-skewers.html", root), html);

@@ -15,4 +15,5 @@ for (const file of code) {
   await writeFile("dist/" + file, data);
 }
 await writeFile("dist/index.html", html);
-console.log(`Built ${assets.length + code.length + 1} files in dist/`);
+await import("./privacy/build.mjs");
+console.log(`Built ${assets.length + code.length + 4} files in dist/`);
