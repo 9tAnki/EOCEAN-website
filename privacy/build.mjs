@@ -57,6 +57,7 @@ const articles = languages
           <ul>
           <li><a href="https://policies.google.com/privacy?hl=${id}">Google · ${esc(t.title)}</a></li>
           <li><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure?hl=${id}">Google AdMob · Android SDK</a></li>
+          <li><a href="https://developer.android.com/games/pgs/data-collection?hl=${id}">Google Play Games · Android SDK</a></li>
           <li><a href="https://policies.google.com/technologies/retention?hl=${id}">Google · Data retention</a></li>
           <li><a href="https://vercel.com/legal/privacy-policy">Vercel · ${esc(t.title)}</a></li>
           <li><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare · ${esc(t.title)}</a></li>

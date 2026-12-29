@@ -2,6 +2,7 @@ import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
 
 const mime = {
+  txt: "text/plain; charset=utf-8",
   html: "text/html",
   css: "text/css",
   js: "text/javascript",
@@ -13,7 +14,7 @@ createServer(async (req, res) => {
   const path = new URL(req.url, "http://localhost").pathname;
   const file = path === "/" ? "index.html" : path.slice(1);
   const privacy = /^privacy\/(orange-skewers\.html|policy\.css|language\.js)$/.test(file);
-  if (privacy || /^(index\.html|collection\.js|app\.js|site\.css|art\/[\w-]+\.(webp|svg))$/.test(file)) {
+  if (privacy || file === "app-ads.txt" || /^(index\.html|collection\.js|app\.js|site\.css|art\/[\w-]+\.(webp|svg))$/.test(file)) {
     try {
       const data = await readFile(new URL(privacy ? "dist/" + file : file, import.meta.url));
       res.writeHead(200, { "Content-Type": mime[file.split(".").pop()], "Cache-Control": "no-store" });

@@ -165,7 +165,7 @@ test("Assets stay local and the email contact remains available", () => {
 });
 
 test("The production bundle includes exactly the referenced public files", () => {
-  const sources = ["app.js", "collection.js", "index.html", "site.css"];
+  const sources = ["app.js", "collection.js", "index.html", "site.css", "app-ads.txt"];
   assert.deepEqual(readdirSync("dist").sort(), [...sources, "art", "privacy"].sort());
   assert.deepEqual(readdirSync("dist/privacy").sort(), ["language.js", "orange-skewers.html", "policy.css"]);
   assert.deepEqual(readdirSync("dist/art").sort(), [...assets].map((file) => file.slice(4)).sort());
@@ -175,6 +175,15 @@ test("The production bundle includes exactly the referenced public files", () =>
     if (path.endsWith(".webp")) assert.equal(data.toString("ascii", 8, 12), "WEBP");
     if (path.endsWith(".svg")) assert.match(data.toString(), /^<svg\b/);
   }
+});
+
+test("AdMob direct seller records survive the build unchanged", () => {
+  const body = readFileSync("dist/app-ads.txt", "utf8");
+  assert.equal(body, readFileSync("app-ads.txt", "utf8"));
+  const entries = body.split(/\r?\n/).map(line => line.trim()).filter(line => line && !line.startsWith("#"));
+  assert.ok(entries.some(line => /^google\.com,\s*pub-\d{16},\s*DIRECT,\s*f08c47fec0942fa0$/.test(line)));
+  assert.equal(new Set(entries).size, entries.length);
+  assert.doesNotMatch(body, /ca-app-pub-|<html|3940256099942544/);
 });
 
 test("Orange Skewers privacy policy includes all locales as static text with working anchors", () => {
@@ -189,6 +198,10 @@ test("Orange Skewers privacy policy includes all locales as static text with wor
     assert.ok(page.includes(copy.title));
     assert.ok(page.includes(copy.app));
     assert.equal(copy.sections.length, 6);
+    assert.match(copy.sections[1].join(" "), /Google Drive/);
+    assert.match(copy.sections[2].join(" "), /AdMob/);
+    assert.match(copy.sections[2].join(" "), /UMP/);
+    assert.ok(page.includes("https://developer.android.com/games/pgs/data-collection?hl=" + lang));
     assert.ok(copy.sections.flat().every(line => line.length));
   }
   for (const anchor of page.matchAll(/href="#([^"]+)"/g)) {
