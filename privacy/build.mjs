@@ -1,17 +1,12 @@
 import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 
-const policy = JSON.parse(
-  await readFile(new URL("./orange-skewers.json", import.meta.url), "utf8"),
-);
-const { texts, email, url, developer, updated } = policy;
 const esc = (s) =>
   s
     .replaceAll("&", "&amp;")
     .replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;");
-const languages = Object.entries(texts);
 const root = new URL("../dist/privacy/", import.meta.url);
 await mkdir(root, { recursive: true });
 async function publish(name) {
@@ -21,36 +16,62 @@ async function publish(name) {
 }
 const css = await publish("policy.css");
 const script = await publish("language.js");
-const options = languages
-  .map(([id, t]) => `<option value="${id}" lang="${id}">${esc(t.label)}</option>`)
-  .join("");
-const fallback = languages
-  .map(([id, t]) => `<a href="#${id}" lang="${id}">${esc(t.label)}</a>`)
-  .join(" · ");
-const articles = languages
-  .map(([id, t]) => {
-    const menu = t.sections
-      .map(([name], index) => `<a href="#${id}-s${index}">${esc(name)}</a>`)
-      .join("");
-    const body = t.sections
-      .map(
-        ([heading, ...lines], index) =>
-          `<section id="${id}-s${index}"><h2>${esc(heading)}</h2>${lines.map((line) => `<p>${esc(line)}</p>`).join("")}</section>`,
-      )
-      .join("\n");
-    return `<article id="${id}" lang="${id}">
+const rockCss = await publish("deep-rock-watch.css");
+
+await buildPolicy("orange-skewers", "orange-icon.webp", "com.littleorange.skewers");
+await buildPolicy("deep-rock-watch", "rock-icon.webp", "cn.eoceantech.deeprockwatch", rockCss);
+
+async function buildPolicy(slug, icon, appId, extraCss = "") {
+  const policy = JSON.parse(await readFile(new URL(`./${slug}.json`, import.meta.url), "utf8"));
+  const { texts, email, url, developer, updated } = policy;
+  const languages = Object.entries(texts);
+  const zh = esc(texts["zh-CN"].app);
+  const en = esc(texts.en.app);
+  const theme = extraCss ? `\n  <link rel="stylesheet" href="${extraCss}">` : "";
+  if (!url.endsWith("/privacy/" + slug + ".html") || (policy.package && appId !== policy.package)) {
+    throw new Error("Inconsistent privacy policy metadata for " + slug);
+  }
+  const options = languages
+    .map(([id, t]) => `<option value="${id}" lang="${id}">${esc(t.label)}</option>`)
+    .join("");
+  const fallback = languages
+    .map(([id, t]) => `<a href="#${id}" lang="${id}">${esc(t.label)}</a>`)
+    .join(" · ");
+  const articles = languages
+    .map(([id, t]) => {
+      const menu = t.sections
+        .map(([name], index) => `<a href="#${id}-s${index}">${esc(name)}</a>`)
+        .join("");
+      const shortcut = t.quick
+        ? `<p class="quick"><a href="#${id}-s5">${esc(t.quick)}</a></p>`
+        : "";
+      // The CDN can make mailto links depend on its decoding script.
+      const plainContact = t.request
+        ? `<noscript><p>${esc(t.contact)} · ${esc(email.replace("@", " [at] "))}</p></noscript>`
+        : "";
+      const deletion = t.request
+        ? `<p class="request"><a href="mailto:${esc(email)}?subject=${encodeURIComponent(t.app+" - "+t.request)}">${esc(t.request)}</a><span>${esc(email)}</span></p>` +
+          plainContact + `<p><a href="https://support.google.com/googleplay/answer/9130646?hl=${id}">${esc(t.support)}</a></p>`
+        : "";
+      const body = t.sections
+        .map(
+          ([heading, ...lines], index) =>
+            `<section id="${id}-s${index}"><h2>${esc(heading)}</h2>${lines.map((line) => `<p>${esc(line)}</p>`).join("")}${index === 5 ? deletion : ""}</section>`,
+        )
+        .join("\n");
+      return `<article id="${id}" lang="${id}">
     <header>
-      <img src="/art/orange-icon.webp" alt="" width="92" height="92">
+      <img src="/art/${icon}" alt="" width="92" height="92">
       <div><p class="app">${esc(t.app)} <span>Android</span></p>
       <h1>${esc(t.title)}</h1>
-      <time datetime="${updated}">${esc(t.date)}</time></div>
+      <time datetime="${updated}">${esc(t.date)}</time>${shortcut}</div>
     </header>
     <div class="reading">
       <nav aria-label="${esc(t.title)}">${menu}<a href="#${id}-contact">${esc(t.contact)}</a></nav>
       <div class="body">
         ${body}
         <section class="contact" id="${id}-contact">
-          <h2>${esc(t.contact)}</h2><p><a href="mailto:${esc(email)}">${esc(email)}</a></p>
+          <h2>${esc(t.contact)}</h2><p><a href="mailto:${esc(email)}">${esc(email)}</a></p>${plainContact}
         </section>
         <section class="resources">
           <h2>${esc(t.more)}</h2>
@@ -66,18 +87,18 @@ const articles = languages
       </div>
     </div>
   </article>`;
-  })
-  .join("\n");
-const html = `<!doctype html>
+    })
+    .join("\n");
+  const html = `<!doctype html>
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="OrangePaw Studio · 小橘烤串 Android 版隐私政策 · Ginger’s Grill Privacy Policy">
+  <meta name="description" content="${esc(developer)} · ${zh} Android 版隐私政策 · ${en} Privacy Policy">
   <link rel="canonical" href="${esc(url)}">
-  <link rel="icon" href="/art/orange-icon.webp">
-  <title>小橘烤串 · 隐私政策 | Ginger’s Grill Privacy Policy</title>
-  <link rel="stylesheet" href="${css}">
+  <link rel="icon" href="/art/${icon}">
+  <title>${zh} · 隐私政策 | ${en} Privacy Policy</title>
+  <link rel="stylesheet" href="${css}">${theme}
   <script src="${script}" defer></script>
 </head>
 <body>
@@ -87,7 +108,8 @@ const html = `<!doctype html>
     </div>
   </div>
   <main class="wrap"><noscript><div class="translations">${fallback}</div></noscript>${articles}</main>
-  <footer class="wrap">© 2026 ${esc(developer)} <span>com.littleorange.skewers</span></footer>
+  <footer class="wrap">© 2026 ${esc(developer)} <span>${esc(appId)}</span></footer>
 </body>
 </html>\n`;
-await writeFile(new URL("orange-skewers.html", root), html);
+  await writeFile(new URL(slug + ".html", root), html);
+}

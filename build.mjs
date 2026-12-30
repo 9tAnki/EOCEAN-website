@@ -17,4 +17,5 @@ for (const file of code) {
 await writeFile("dist/index.html", html);
 await copyFile("app-ads.txt", "dist/app-ads.txt");
 await import("./privacy/build.mjs");
-console.log(`Built ${assets.length + code.length + 5} files in dist/`);
+const policies = await readdir("dist/privacy");
+console.log(`Built ${assets.length + code.length + policies.length + 2} files in dist/`);

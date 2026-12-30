@@ -13,7 +13,7 @@ const port = 43819;
 createServer(async (req, res) => {
   const path = new URL(req.url, "http://localhost").pathname;
   const file = path === "/" ? "index.html" : path.slice(1);
-  const privacy = /^privacy\/(orange-skewers\.html|policy\.css|language\.js)$/.test(file);
+  const privacy = /^privacy\/(orange-skewers\.html|deep-rock-watch\.(html|css)|policy\.css|language\.js)$/.test(file);
   if (privacy || file === "app-ads.txt" || /^(index\.html|collection\.js|app\.js|site\.css|art\/[\w-]+\.(webp|svg))$/.test(file)) {
     try {
       const data = await readFile(new URL(privacy ? "dist/" + file : file, import.meta.url));

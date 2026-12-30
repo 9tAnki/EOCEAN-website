@@ -1,0 +1,401 @@
+{
+  "developer": "OrangePaw Studio",
+  "package": "cn.eoceantech.deeprockwatch",
+  "email": "anson@eocean.email",
+  "updated": "2026-12-30",
+  "url": "https://www.eoceantech.cn/privacy/deep-rock-watch.html",
+  "texts": {
+    "zh-CN": {
+      "label": "简体中文",
+      "app": "深岩守望",
+      "title": "隐私政策",
+      "contact": "隐私联系邮箱",
+      "online": "查看网页版",
+      "back": "返回",
+      "more": "相关说明",
+      "date": "更新于 2026 年 12 月 30 日",
+      "quick": "管理或删除数据",
+      "request": "请求删除数据",
+      "support": "Google Play 游戏数据删除指南",
+      "sections": [
+        [
+          "适用范围与本机存档",
+          "本政策适用于 OrangePaw Studio 提供的 Android 游戏《深岩守望》，面向 13 岁及以上的青少年和成人。你可以离线以游客身份游玩，不用创建工作室账号。",
+          "游戏在应用私有空间保存矿区进度、武器、钻石、道具、奖励次数、教程、续玩位置和设置。游客档与各个玩家档分开保存。游戏不会把存档上传到工作室自有服务器。"
+        ],
+        [
+          "Google Play 游戏身份",
+          "联网版本启动时，Google Play 游戏服务可能根据设备设置自动认证。Google 可能处理玩家 ID、昵称、头像、使用情况及诊断数据，用于身份验证、提供游戏功能和改进服务。游戏用玩家 ID 区分存档，并显示当前昵称。",
+          "首次关联时由你确认是否使用该玩家档。你可以复制游客进度，原游客档仍会保留。切回游客不会退出系统 Google 账号。你可以在 Google Play 游戏设置中管理登录和资料可见性。"
+        ],
+        [
+          "云存档与战绩",
+          "登录后打开云存档可对比本机与云端进度。选择上传或开启通关自动备份后，Google Play 游戏会将进度、教程状态、续玩位置和更新时间保存在 Google Drive 的游戏专用空间。游戏无法借此读取其他文件。遇到冲突时需选择保留哪份进度。",
+          "战绩同步与备份各自独立。选择提交并查看某个 Google Play 排行榜时，游戏会发送该模式的有效成绩。开启战绩同步还会上传战役和无尽模式的最高成绩及已获成就，并在重连后重试。关闭同步会停止后续自动提交，已有记录仍会保留。其他人能否看见你的资料与战绩取决于 Google Play 游戏的隐私设置。"
+        ],
+        [
+          "激励广告与隐私选择",
+          "观看 Google AdMob 激励视频由你决定。联网启动时，即使不看广告，Google 用户消息平台（UMP）也可能更新你的选择并显示当地适用的提示。允许请求广告后，广告 SDK 可初始化。只有你选择观看时，游戏才会请求视频。测试版本可能使用测试广告。",
+          "Google 广告 SDK 可能收集和共享 IP 地址及据此估算的大致位置、广告 ID、应用组 ID、适用的设备或账号标识符、启动和点击记录、视频观看情况、崩溃日志和性能诊断数据，用于广告投放与衡量、分析和防欺诈。实际处理取决于地区、设备及隐私设置。",
+          "在“账号与服务 → 隐私选项 → 广告隐私选项”中，可以查看、更改或撤回当地提供的选择。也可通过 Android 设置管理广告 ID。"
+        ],
+        [
+          "自愿分享",
+          "分享时，游戏通过 Android 分享面板提供战绩文字或图片，可能包含游戏名、通关进度、成就和游戏链接。战绩图不含账号资料。由你选择接收应用和收件人，游戏不会读取通讯录。发出后，接收服务按自己的政策处理内容。临时图片保存在缓存中，应用启动或再次生成图片时会尝试清理超过 24 小时的旧图。"
+        ],
+        [
+          "管理或删除数据",
+          "在《深岩守望》的“账号与服务 → 管理数据”选择“删除本机进度”并两次确认，即可删除当前存档。清除 Android 应用存储或卸载可移除整台设备上的本游戏数据，包括其他本机存档及偏好。未备份的进度无法恢复。",
+          "登录对应玩家后，在同一菜单选择“删除云存档”并两次确认。删除本机进度和删除云存档互不替代，都不会删除 Google 账号、成就或排行榜记录。你也可以在 Google Play 游戏个人资料中删除本游戏的相关数据。",
+          "即使已卸载游戏，也可通过下方邮箱联系 OrangePaw Studio 请求删除由我们掌握的数据或获取帮助。请说明游戏名、要删除的数据及必要的识别信息。不要发送密码、验证码或身份证件。我们会核实请求，并说明哪些记录需由你在 Google 端处理。"
+        ],
+        [
+          "保存、安全及服务提供方",
+          "进度在本机或云端保存到被覆盖或删除为止。Google Play 游戏服务和 Google 广告 SDK 使用 HTTPS 或 TLS 加密传输。Google 依据其隐私政策和留存规则处理数据，处理地点可能在你所在地区以外。工作室不出售你的个人信息。",
+          "浏览本网页时，网站托管和安全服务商 Vercel、Cloudflare 可能处理 IP 地址、浏览器信息和请求日志，用于传送内容、安全防护与故障排查。本页不投放广告。Cloudflare 还可能处理页面加载时间等性能数据。"
+        ],
+        [
+          "你的权利与联系我们",
+          "你可以通过下方邮箱请求查询、更正、删除数据、撤回同意或提出异议。家长或监护人也可代为联系。未成年人在当地法律要求时，应先征得监护人同意再使用相关联网功能。",
+          "我们按适用法律处理请求，仅在回复、解决问题和履行法律义务所需的时间内保留联系邮件。政策更新时，我们会在此页公布新内容并注明日期。"
+        ]
+      ]
+    },
+    "zh-TW": {
+      "label": "繁體中文",
+      "app": "深岩守望",
+      "title": "隱私權政策",
+      "contact": "隱私聯絡信箱",
+      "online": "查看網頁版",
+      "back": "返回",
+      "more": "相關說明",
+      "date": "更新於 2026 年 12 月 30 日",
+      "quick": "管理或刪除資料",
+      "request": "要求刪除資料",
+      "support": "刪除 Google Play 遊戲資料的說明",
+      "sections": [
+        [
+          "適用範圍與本機存檔",
+          "本政策適用於 OrangePaw Studio 推出的 Android 遊戲《深岩守望》，主要提供給年滿 13 歲的青少年及成人。你可以訪客身分離線遊玩，無須另行註冊工作室帳號。",
+          "遊戲在應用程式的專用空間儲存礦區進度、武器、鑽石、道具、獎勵次數、教學紀錄、續玩位置及設定。訪客與個別玩家的進度分開儲存。遊戲不會將存檔上傳至工作室自有的伺服器。"
+        ],
+        [
+          "Google Play 遊戲身分",
+          "支援連線的版本啟動時，Google Play 遊戲服務可能依裝置設定自動驗證身分。為了驗證身分、提供遊戲功能及改善服務，Google 可能處理玩家 ID、暱稱、頭像、使用情況與診斷資料。遊戲使用玩家 ID 區分存檔，並顯示目前玩家的暱稱。",
+          "首次連結時由你確認是否使用該玩家的存檔。複製訪客進度後，原訪客存檔仍會保留。切換至訪客不會登出裝置上的 Google 帳戶。你可以在 Google Play 遊戲設定中管理登入方式及個人資料的公開範圍。"
+        ],
+        [
+          "雲端存檔與戰績",
+          "登入後開啟雲端存檔，可以比較本機和雲端的進度。選擇上傳或開啟過關自動備份後，Google Play 遊戲會將進度、教學紀錄、續玩位置及更新時間儲存在 Google 雲端硬碟（Google Drive）的遊戲專用空間。遊戲無法藉此讀取其他檔案。存檔發生衝突時，請選擇要保留的版本。",
+          "戰績同步和備份可以分別設定。選擇提交並查看 Google Play 排行榜時，遊戲會傳送該模式的有效成績。開啟戰績同步後，也會上傳戰役及無盡模式的最高成績和已獲得的成就，並在重新連線時重試。關閉同步會停止後續自動提交，已上傳的紀錄仍會保留。其他人能否看見你的個人資料和戰績，取決於 Google Play 遊戲的隱私權設定。"
+        ],
+        [
+          "獎勵廣告與隱私權選項",
+          "你可以自行決定是否觀看 Google AdMob 獎勵影片。連網啟動時，即使不看廣告，Google 使用者訊息平台（UMP）也可能更新你的選擇並顯示當地適用的提示。允許請求廣告後，廣告 SDK 即可初始化。只有你選擇觀看時，遊戲才會要求載入影片。測試版可能使用測試廣告。",
+          "Google 廣告 SDK 可能收集並分享 IP 位址及據此推估的大概位置、廣告 ID、應用程式組 ID、適用的裝置或帳戶識別碼、啟動和點按紀錄、影片觀看情況、當機記錄與效能診斷資料，用於放送及評估廣告、分析與防範詐欺。實際處理情形取決於地區、裝置和隱私權設定。",
+          "你可以到「帳號與服務 → 隱私選項 → 廣告隱私選項」查看、變更或撤回當地提供的選擇，也可在 Android 設定中管理廣告 ID。"
+        ],
+        [
+          "自主分享",
+          "分享時，遊戲透過 Android 分享選單提供戰績文字或圖片，其中可能包含遊戲名稱、過關進度、成就與遊戲連結。戰績圖不含帳號資料。你可以選擇接收的應用程式及對象，遊戲不會讀取通訊錄。送出後，接收服務依其政策處理內容。暫存圖片會保留在快取中，遊戲啟動或再次製作圖片時會嘗試清除超過 24 小時的舊圖。"
+        ],
+        [
+          "管理或刪除資料",
+          "在《深岩守望》的「帳號與服務 → 管理資料」選擇「刪除本機進度」並確認兩次，即可刪除目前的存檔。清除 Android 應用程式儲存空間或解除安裝，可移除此裝置上所有本遊戲的資料，包括其他本機存檔及偏好設定。未備份的進度無法復原。",
+          "登入對應玩家後，在同一選單選擇「刪除雲端存檔」並確認兩次。本機和雲端存檔需分別刪除，這些操作不會刪除 Google 帳戶、成就或排行榜紀錄。你也可以在 Google Play 遊戲個人資料中刪除本遊戲的相關資料。",
+          "即使已解除安裝，也可以透過下方信箱聯絡 OrangePaw Studio，要求刪除我們持有的資料或尋求協助。請提供遊戲名稱、要刪除的資料及必要的識別資訊。請勿傳送密碼、驗證碼或身分證件。我們會核實要求，並說明哪些紀錄需要你透過 Google 處理。"
+        ],
+        [
+          "保留期限、安全與服務提供者",
+          "本機和雲端進度會保留到遭覆寫或刪除為止。Google Play 遊戲服務與 Google 廣告 SDK 使用 HTTPS 或 TLS 加密傳輸。Google 依其隱私權政策及保留規則處理資料，處理地點可能在你所在地區以外。工作室不會出售你的個人資料。",
+          "瀏覽本網頁時，網站代管與安全服務商 Vercel、Cloudflare 可能處理 IP 位址、瀏覽器資訊和請求紀錄，以提供網頁、安全防護及排除問題。本頁不放送廣告。Cloudflare 也可能處理頁面載入時間等效能資料。"
+        ],
+        [
+          "你的權利與聯絡方式",
+          "你可以透過下方信箱要求查詢、更正或刪除資料，撤回同意或提出異議。家長或監護人也可以代為聯絡。當地法律有要求時，未成年人使用相關連線功能前應先取得監護人同意。",
+          "我們會依適用法律處理要求，僅在回覆、解決問題及履行法律義務所需的期間內保留聯絡郵件。政策更新時，我們會在本頁公布新內容，並註明日期。"
+        ]
+      ]
+    },
+    "en": {
+      "label": "English",
+      "app": "Deep Rock Watch",
+      "title": "Privacy Policy",
+      "contact": "Privacy contact",
+      "online": "View online",
+      "back": "Back",
+      "more": "Further information",
+      "date": "Updated December 30, 2026",
+      "quick": "Manage or delete data",
+      "request": "Request data deletion",
+      "support": "Delete your Google Play Games data",
+      "sections": [
+        [
+          "Who this covers and what stays on your device",
+          "This policy covers Deep Rock Watch for Android by OrangePaw Studio. The game is designed for teens aged 13 and up and for adults. You can play offline as a guest without creating a studio account.",
+          "The game keeps mine progress, weapons, gems, items, reward counts, tutorial state, resume points and preferences in private app storage. Guest and player saves are separate. The game does not send saves to servers operated by the studio."
+        ],
+        [
+          "Google Play Games identity",
+          "When a connected version starts, Google Play Games Services may authenticate you automatically based on your device settings. Google may process a player ID, gamer name, avatar, usage and diagnostic data to authenticate players, run game features and improve its services. The game uses your ID to separate saves and shows your gamer name.",
+          "You confirm which player save to use when first linking your progress. Copying guest progress leaves the original intact. Returning to guest mode keeps your Google Account signed in on the device. You can manage sign-in and profile visibility in Google Play Games settings."
+        ],
+        [
+          "Cloud saves and scores",
+          "After signing in, open cloud saves to compare your local and online progress. If you upload a save or enable automatic backups after a win, Google Play Games stores progress, tutorial state, resume points and the time of the update in the game's private area of Google Drive. This does not grant access to other files. If versions conflict, you choose which to keep.",
+          "Score sync and backups are independent. Submitting a score to view a Google Play leaderboard sends the valid score for that mode. Enabling score sync also uploads your best campaign and Endless scores and unlocked achievements, retrying when you reconnect. Turning it off stops future automatic submissions. Existing records remain. Your Google Play Games privacy settings control who can see your profile and results."
+        ],
+        [
+          "Rewarded ads and privacy choices",
+          "You decide whether to watch a Google AdMob rewarded video. When you start the game online, Google's User Messaging Platform (UMP) may check your privacy choices and show a regional notice even if you never watch an ad. The ads SDK can initialize once ad requests are permitted. The game requests a video only when you choose to watch. Test builds may use test ads.",
+          "Google's ads SDK may collect and share IP addresses and approximate location inferred from them, advertising and app set IDs, applicable device or account identifiers, app launches, taps, video views, crash logs and performance diagnostics. Google uses this information for ad delivery and measurement, analytics and fraud prevention. Processing varies by region, device and privacy settings.",
+          "Go to Account & services → Privacy → Ad privacy options to review, change or withdraw choices offered in your region. You can also manage your advertising ID in Android settings."
+        ],
+        [
+          "Sharing results",
+          "When you share, the game offers text or an image through the Android share sheet. It may include the game title, progress, achievements and a game link. The image contains no account details. You choose the receiving app and recipient. The game does not read your contacts. The receiving service handles the content under its own policy. The game tries to remove cached images older than 24 hours when it starts or creates another image."
+        ],
+        [
+          "Manage or delete data",
+          "In Deep Rock Watch, go to Account & services → Manage data. Choose Erase device save and confirm twice to delete the active save. Clearing app storage in Android or uninstalling removes all local game data, including other device saves and preferences. You cannot recover progress without a backup.",
+          "Sign in as the relevant player and select Delete cloud save in the same menu. Confirm twice. Local and cloud deletion are separate. Neither removes your Google Account, achievements or leaderboard records. You can also delete the game's data through your Google Play Games profile.",
+          "Even after uninstalling, you can email OrangePaw Studio below to request deletion of data we hold or get help. Tell us the game title, which data to delete and only the details needed to identify it. Do not send passwords, verification codes or identity documents. We will verify your request and explain which records you need to manage through Google."
+        ],
+        [
+          "Retention, security and service providers",
+          "Local and cloud saves remain until overwritten or deleted. Google Play Games Services and Google's ads SDK encrypt data in transit using HTTPS or TLS. Google handles data under its privacy and retention policies and may process it outside your region. The studio does not sell your personal information.",
+          "When you visit this page, our hosting and security providers Vercel and Cloudflare may process IP addresses, browser details and request logs to deliver and secure the page and troubleshoot problems. This page shows no ads. Cloudflare may also process performance data such as page load times."
+        ],
+        [
+          "Your rights and how to reach us",
+          "Use the email below to request access, correction or deletion, withdraw consent or object to processing. A parent or guardian can contact us on a minor’s behalf. Where local law requires it, minors should obtain a guardian’s consent before using the relevant online features.",
+          "We handle requests under applicable law. We retain correspondence only as long as needed to reply, resolve the matter and meet legal obligations. We will post changes here with the date of the update."
+        ]
+      ]
+    },
+    "fr": {
+      "label": "Français",
+      "app": "Veilleurs des mines",
+      "title": "Politique de confidentialité",
+      "contact": "Contact pour la confidentialité",
+      "online": "Consulter en ligne",
+      "back": "Retour",
+      "more": "Pour en savoir plus",
+      "date": "Mise à jour le 30 décembre 2026",
+      "quick": "Gérer ou supprimer mes données",
+      "request": "Demander la suppression de mes données",
+      "support": "Supprimer les données de Google Play Jeux",
+      "sections": [
+        [
+          "Jeu concerné et sauvegardes locales",
+          "Cette politique concerne Veilleurs des mines, le jeu Android d’OrangePaw Studio destiné aux adolescents de 13 ans et plus et aux adultes. Vous pouvez jouer hors ligne en mode invité sans créer de compte auprès du studio.",
+          "Le jeu conserve dans son espace privé sur l’appareil la progression dans les mines, les armes, les gemmes, les objets, les compteurs de récompenses, le tutoriel, les points de reprise et les préférences. Chaque profil dispose de sa propre sauvegarde, y compris le profil invité. Le jeu n’envoie pas ces sauvegardes aux serveurs du studio."
+        ],
+        [
+          "Identité Google Play Jeux",
+          "Au démarrage des versions connectées, les services Google Play Jeux peuvent vous authentifier automatiquement selon les réglages de l’appareil. Google peut traiter votre identifiant de joueur, votre pseudonyme, votre avatar et des données d’utilisation et de diagnostic pour vérifier votre identité, fournir les fonctions de jeu et améliorer ses services. Le jeu utilise votre identifiant pour distinguer les sauvegardes et affiche votre pseudonyme.",
+          "Lors de la première association, vous confirmez le profil à utiliser. Copier la progression du profil invité conserve l’original. Revenir au mode invité ne vous déconnecte pas de votre compte Google sur l’appareil. Vous pouvez gérer la connexion et la visibilité de votre profil dans les paramètres de Google Play Jeux."
+        ],
+        [
+          "Sauvegarde en ligne et scores",
+          "Après la connexion, ouvrez la sauvegarde en ligne pour comparer les parties. Si vous envoyez une sauvegarde ou activez la sauvegarde automatique après une victoire, Google Play Jeux conserve la progression, l’état du tutoriel, le point de reprise et la date de mise à jour dans l’espace privé du jeu sur Google Drive. Le jeu n’a ainsi accès à aucun autre fichier. En cas de conflit, vous choisissez la version à conserver.",
+          "La synchronisation des scores est indépendante des sauvegardes. Lorsque vous choisissez d’envoyer un score pour consulter un classement Google Play, le jeu transmet le score valide du mode concerné. Si vous activez la synchronisation, il envoie aussi vos records de campagne et du mode sans fin et vos succès, avec une nouvelle tentative à la reconnexion. La désactiver arrête les envois automatiques futurs, sans effacer les résultats existants. Vos réglages Google Play Jeux déterminent qui peut voir votre profil et vos scores."
+        ],
+        [
+          "Annonces avec récompense et confidentialité",
+          "Vous choisissez de regarder ou non les vidéos avec récompense Google AdMob. Au lancement en ligne, la plateforme de messages utilisateur de Google (UMP) peut vérifier vos choix et afficher une demande selon votre région, même si vous ne regardez aucune publicité. Le SDK publicitaire peut démarrer dès que les demandes d’annonces sont autorisées. Le jeu demande une vidéo uniquement à votre initiative. Les versions de test peuvent afficher des annonces de test.",
+          "Le SDK publicitaire de Google peut recueillir et partager l’adresse IP et la position approximative qui en découle, les identifiants publicitaires et d’ensemble d’applications, certains identifiants d’appareil ou de compte, les ouvertures du jeu, les interactions, les vidéos vues, les journaux de plantage et les diagnostics de performance. Ces données servent à diffuser et mesurer les annonces, à analyser leur utilisation et à lutter contre la fraude. Le traitement varie selon la région, l’appareil et vos choix.",
+          "Dans Compte et services → Confidentialité → Confidentialité des annonces, vous pouvez consulter, modifier ou retirer vos choix selon les options disponibles dans votre région. Android permet aussi de gérer votre identifiant publicitaire."
+        ],
+        [
+          "Partage des résultats",
+          "La feuille de partage Android propose du texte ou une image pouvant contenir le titre, la progression, les succès et un lien vers le jeu. L’image ne contient aucune donnée de compte. Vous choisissez l’application et le destinataire. Le jeu ne lit pas vos contacts. Le service destinataire applique sa propre politique. Le jeu tente d’effacer les images en cache de plus de 24 heures au démarrage ou à la création d’une nouvelle image."
+        ],
+        [
+          "Gérer ou supprimer mes données",
+          "Dans Veilleurs des mines, ouvrez Compte et services → Gérer les données. Touchez « Effacer la partie locale » et confirmez deux fois pour supprimer la sauvegarde active. Effacer le stockage de l’application dans Android ou désinstaller le jeu supprime toutes ses données locales, y compris les autres parties et préférences. Toute progression sans copie de secours est perdue.",
+          "Connectez-vous au profil concerné et choisissez « Effacer la sauvegarde cloud » dans le même menu. Confirmez deux fois. Les suppressions locale et en ligne sont indépendantes et ne suppriment ni le compte Google, ni les succès, ni les classements. Votre profil Google Play Jeux permet aussi de supprimer les données du jeu.",
+          "Même après désinstallation, vous pouvez écrire à OrangePaw Studio à l’adresse ci-dessous pour obtenir de l’aide ou demander la suppression des données que nous détenons. Indiquez le titre du jeu, les données visées et les seuls renseignements nécessaires pour les identifier. N’envoyez ni mot de passe, ni code de vérification, ni pièce d’identité. Nous vérifierons votre demande et préciserons quels éléments gérer directement auprès de Google."
+        ],
+        [
+          "Conservation, sécurité et prestataires",
+          "Les sauvegardes locales et en ligne restent disponibles jusqu’à leur remplacement ou leur suppression. Les services Google Play Jeux et le SDK publicitaire de Google chiffrent les échanges via HTTPS ou TLS. Google applique ses propres règles de confidentialité et de conservation et peut traiter les données hors de votre région. Le studio ne vend pas vos données personnelles.",
+          "Pour afficher et protéger cette page et résoudre les incidents, nos prestataires d’hébergement et de sécurité Vercel et Cloudflare peuvent traiter l’adresse IP, les informations du navigateur et les journaux de requêtes. Cette page n’affiche pas de publicité. Cloudflare peut aussi traiter des données de performance telles que le temps de chargement."
+        ],
+        [
+          "Vos droits et nos coordonnées",
+          "Vous pouvez nous écrire pour demander l’accès à vos données, leur rectification ou leur suppression, retirer votre consentement ou vous opposer à un traitement. Un parent ou représentant légal peut agir au nom d’un mineur. Si la loi locale l’exige, les mineurs doivent obtenir son accord avant d’utiliser les fonctions en ligne concernées.",
+          "Nous traitons les demandes conformément au droit applicable et conservons les échanges le temps nécessaire pour répondre, résoudre le problème et respecter nos obligations légales. Toute mise à jour sera publiée ici avec sa date."
+        ]
+      ]
+    },
+    "ja": {
+      "label": "日本語",
+      "app": "深岩の番人",
+      "title": "プライバシーポリシー",
+      "contact": "プライバシーに関するお問い合わせ",
+      "online": "ウェブ版を開く",
+      "back": "戻る",
+      "more": "関連情報",
+      "date": "更新日 2026年12月30日",
+      "quick": "データの管理と削除",
+      "request": "データの削除を依頼する",
+      "support": "Google Play ゲームのデータを削除する方法",
+      "sections": [
+        [
+          "対象と端末への保存",
+          "このポリシーは、OrangePaw Studio が提供する Android ゲーム『深岩の番人』に適用されます。本作は13歳以上の方を対象としています。スタジオのアカウントを作成しなくても、ゲストとしてオフラインで遊べます。",
+          "鉱区の進行状況、武器、ダイヤ、アイテム、報酬の受取回数、チュートリアルの状況、再開地点、設定をアプリ専用の領域に保存します。ゲストと各プレイヤーの記録は別々です。ゲームがセーブデータをスタジオ独自のサーバーへ送信することはありません。"
+        ],
+        [
+          "Google Play ゲームのプレイヤー情報",
+          "オンライン機能を備えたバージョンでは、起動時に端末の設定に応じて Google Play ゲームサービスが自動認証を行う場合があります。Google は認証、ゲーム機能の提供、サービスの改善のため、プレイヤー ID、表示名、アバター、使用状況、診断情報を処理することがあります。本作では ID でセーブデータを区別し、現在の表示名を画面に表示します。",
+          "初めて連携するときに、使用する記録を確認できます。ゲストの進行状況をコピーしても元の記録は残ります。ゲストに戻っても端末の Google アカウントからはログアウトされません。ログインとプロフィールの公開範囲は Google Play ゲームの設定で管理できます。"
+        ],
+        [
+          "クラウド保存と戦績",
+          "ログイン後、クラウドの記録を開いて端末の記録と比較できます。アップロードを選ぶか、クリア時の自動バックアップを有効にすると、Google Play ゲームが進行状況、チュートリアルの状況、再開地点、更新時刻を Google ドライブ（Google Drive）のゲーム専用領域に保存します。この機能で他のファイルを読み取ることはできません。記録が競合した場合は、残す方を選べます。",
+          "戦績の同期とバックアップは個別に設定できます。スコアを送信して Google Play ランキングを見る操作では、選んだモードの有効なスコアを送信します。戦績の同期を有効にすると、キャンペーンとエンドレスの最高記録、獲得した実績も送信し、再接続時に再試行します。同期をオフにすると以後の自動送信は止まりますが、送信済みの記録は残ります。プロフィールと戦績の公開範囲は Google Play ゲームの設定に従います。"
+        ],
+        [
+          "リワード広告とプライバシー設定",
+          "Google AdMob の動画広告を見て報酬を得るかどうかは、ご自身で選べます。広告を見なくても、オンラインでの起動時に Google のユーザー メッセージング プラットフォーム（UMP）が設定を確認し、地域に応じた案内を表示する場合があります。広告リクエストが許可されると広告 SDK が初期化されることがあります。動画は視聴を選んだときだけリクエストします。テスト版ではテスト広告を使うことがあります。",
+          "Google の広告 SDK は、IP アドレスとそこから推定されるおおよその位置、広告 ID、アプリセット ID、該当する端末やアカウントの識別子、アプリの起動、タップ、動画視聴、クラッシュログ、性能の診断情報を収集・共有する場合があります。これらは広告の配信と効果測定、分析、不正防止に使用されます。処理の内容は地域、端末、設定によって異なります。",
+          "「アカウント設定 → プライバシー → 広告のプライバシー設定」で地域に応じた選択内容を確認、変更、撤回できます。広告 ID は Android の設定でも管理できます。"
+        ],
+        [
+          "戦績の共有",
+          "Android の共有画面から、ゲーム名、進行状況、実績、ゲームへのリンクなどを含む文章や画像を共有できます。画像にアカウント情報は含まれません。送信先のアプリと相手はご自身で選びます。本作は連絡先を読み取りません。送信後は共有先のポリシーが適用されます。起動時や次の画像作成時に、作成から24時間を超えたキャッシュ画像の削除を試みます。"
+        ],
+        [
+          "データの管理と削除",
+          "『深岩の番人』で「アカウント設定 → データ管理 → 端末の記録を削除」を選び、2回確認すると、使用中の記録を削除できます。Android の設定でアプリのストレージを消去するか、アンインストールすると、他の記録や設定を含む端末内の本作のデータがすべて削除されます。バックアップのない進行状況は復元できません。",
+          "対象のプレイヤーでログインし、同じメニューの「クラウド記録を削除」を選んで2回確認します。端末とクラウドの記録は別々に削除します。どちらを削除しても Google アカウント、実績、ランキングの記録は残ります。Google Play ゲームのプロフィールからも本作に関するデータを削除できます。",
+          "アンインストール後も、下記のメールアドレスから OrangePaw Studio にデータの削除やサポートを依頼できます。ゲーム名、削除したいデータ、特定に必要な最小限の情報をお知らせください。パスワード、認証コード、本人確認書類は送らないでください。ご依頼を確認し、Google 側で手続きが必要な記録についてもご案内します。"
+        ],
+        [
+          "保存期間、安全対策、外部サービス",
+          "端末とクラウドの記録は上書きまたは削除されるまで保存されます。Google Play ゲームサービスと Google の広告 SDK は HTTPS または TLS で通信を暗号化します。Google は自社のプライバシーポリシーと保存規則に従い、お住まいの地域以外でデータを処理することがあります。スタジオは個人情報を販売しません。",
+          "このページの閲覧時に、ホスティングとセキュリティを提供する Vercel と Cloudflare が、配信、保護、障害対応のために IP アドレス、ブラウザ情報、リクエストログを処理する場合があります。このページに広告は表示されません。Cloudflare が読み込み時間などの性能情報を処理することもあります。"
+        ],
+        [
+          "権利とお問い合わせ",
+          "下記の窓口で開示、訂正、削除の請求、同意の撤回、異議の申し立てを受け付けます。保護者からのご連絡も可能です。地域の法律で必要な場合、未成年の方は該当するオンライン機能を利用する前に保護者の同意を得てください。",
+          "適用法に従って対応し、返信、問題解決、法的義務の履行に必要な期間に限りメールを保存します。このポリシーを変更した場合は更新日とともに本ページに掲載します。"
+        ]
+      ]
+    },
+    "ko": {
+      "label": "한국어",
+      "app": "심층 광산 수호대",
+      "title": "개인정보 처리방침",
+      "contact": "개인정보 문의",
+      "online": "웹에서 보기",
+      "back": "뒤로",
+      "more": "관련 정보",
+      "date": "2026년 12월 30일 업데이트",
+      "quick": "데이터 관리 및 삭제",
+      "request": "데이터 삭제 요청",
+      "support": "Google Play 게임즈 데이터 삭제 방법",
+      "sections": [
+        [
+          "적용 범위와 기기 저장",
+          "이 방침은 OrangePaw Studio가 제공하는 Android 게임 ‘심층 광산 수호대’에 적용됩니다. 이 게임은 만 13세 이상 청소년과 성인을 대상으로 합니다. 스튜디오 계정을 만들지 않아도 게스트로 오프라인에서 플레이할 수 있습니다.",
+          "게임은 광산 진행 상황, 무기, 보석, 아이템, 보상 횟수, 튜토리얼 진행 상태, 이어하기 위치와 설정을 앱 전용 공간에 저장합니다. 게스트와 각 플레이어의 기록은 따로 저장합니다. 게임은 저장 데이터를 스튜디오 자체 서버에 전송하지 않습니다."
+        ],
+        [
+          "Google Play 게임즈 프로필",
+          "온라인 기능이 있는 버전은 실행 시 기기 설정에 따라 Google Play 게임즈 서비스에서 자동으로 인증할 수 있습니다. Google은 인증과 게임 기능 제공, 서비스 개선을 위해 플레이어 ID, 닉네임, 아바타, 사용 기록과 진단 정보를 처리할 수 있습니다. 게임에서는 ID로 저장 데이터를 구분하고 현재 플레이어의 닉네임을 표시합니다.",
+          "처음 연동할 때 사용할 플레이어 기록을 직접 확인합니다. 게스트 기록을 복사해도 원본은 남습니다. 게스트로 돌아가도 기기의 Google 계정에서는 로그아웃되지 않습니다. Google Play 게임즈 설정에서 로그인 방식과 프로필 공개 범위를 관리할 수 있습니다."
+        ],
+        [
+          "클라우드 저장과 전적",
+          "로그인 후 클라우드 기록을 열면 기기 기록과 비교할 수 있습니다. 업로드를 선택하거나 클리어 후 자동 백업을 켜면 Google Play 게임즈가 진행 상황, 튜토리얼 상태, 이어하기 위치와 업데이트 시각을 Google Drive의 게임 전용 공간에 저장합니다. 이 기능으로 다른 파일을 읽을 수 없습니다. 기록이 충돌하면 어느 쪽을 유지할지 직접 선택합니다.",
+          "전적 동기화와 백업은 별도로 설정합니다. 점수를 제출하고 Google Play 순위표를 보는 경우 해당 모드의 유효한 점수가 전송됩니다. 전적 동기화를 켜면 캠페인과 무한 모드의 최고 기록 및 달성한 업적도 전송하고 다시 연결될 때 재시도합니다. 끄면 이후 자동 전송이 중단되며 기존 기록은 남습니다. 프로필과 전적 공개 범위는 Google Play 게임즈의 개인정보 설정에 따릅니다."
+        ],
+        [
+          "보상형 광고와 개인정보 설정",
+          "Google AdMob 보상형 동영상 시청은 선택 사항입니다. 광고를 보지 않더라도 온라인에서 게임을 시작하면 Google 사용자 메시지 플랫폼(UMP)이 선택 사항을 확인하고 지역에 맞는 안내를 표시할 수 있습니다. 광고 요청이 허용되면 광고 SDK가 초기화될 수 있습니다. 게임은 시청을 선택할 때만 동영상을 요청합니다. 테스트 버전에서는 테스트 광고를 사용할 수 있습니다.",
+          "Google 광고 SDK는 IP 주소와 이를 바탕으로 추정한 대략적인 위치, 광고 ID, 앱 세트 ID, 해당하는 기기 또는 계정 식별자, 앱 실행 및 탭 기록, 동영상 시청 기록, 비정상 종료 로그와 성능 진단 정보를 수집하고 공유할 수 있습니다. 이 정보는 광고 게재와 효과 측정, 분석 및 부정행위 방지에 사용됩니다. 처리 방식은 지역, 기기 및 설정에 따라 다릅니다.",
+          "‘계정 및 서비스 → 개인정보 설정 → 광고 개인 정보 설정’에서 해당 지역의 선택 사항을 확인하거나 변경하고 동의를 철회할 수 있습니다. Android 설정에서도 광고 ID를 관리할 수 있습니다."
+        ],
+        [
+          "전적 공유",
+          "Android 공유 메뉴를 통해 게임명, 진행 상황, 업적, 게임 링크 등이 담긴 텍스트나 이미지를 공유할 수 있습니다. 이미지에는 계정 정보가 없습니다. 받을 앱과 상대는 직접 선택하며 게임은 연락처를 읽지 않습니다. 전송 후에는 받는 서비스의 정책이 적용됩니다. 게임을 실행하거나 새 이미지를 만들 때 24시간이 지난 캐시 이미지의 삭제를 시도합니다."
+        ],
+        [
+          "데이터 관리 및 삭제",
+          "‘심층 광산 수호대’의 ‘계정 및 서비스 → 데이터 관리 → 기기 기록 삭제’에서 두 번 확인하면 현재 기록이 삭제됩니다. Android 설정에서 앱 저장 공간을 지우거나 게임을 제거하면 다른 기록과 설정을 포함한 이 게임의 모든 기기 데이터가 삭제됩니다. 백업하지 않은 기록은 복구할 수 없습니다.",
+          "해당 플레이어로 로그인해 같은 메뉴에서 ‘클라우드 기록 삭제’를 선택하고 두 번 확인합니다. 기기와 클라우드 기록은 따로 삭제하며 어느 쪽도 Google 계정, 업적 또는 순위표 기록을 삭제하지 않습니다. Google Play 게임즈 프로필에서도 이 게임의 데이터를 삭제할 수 있습니다.",
+          "게임을 제거한 뒤에도 아래 이메일로 OrangePaw Studio에 문의해 저희가 보유한 데이터의 삭제나 도움을 요청할 수 있습니다. 게임 이름, 삭제할 데이터, 이를 확인하는 데 필요한 최소한의 정보만 알려 주세요. 비밀번호, 인증 코드 또는 신분증은 보내지 마세요. 요청을 확인한 후 Google에서 직접 처리해야 할 기록을 안내합니다."
+        ],
+        [
+          "보관 기간, 보안 및 서비스 제공업체",
+          "기기와 클라우드의 기록은 덮어쓰거나 삭제할 때까지 보관됩니다. Google Play 게임즈 서비스와 Google 광고 SDK는 HTTPS 또는 TLS로 전송 데이터를 암호화합니다. Google은 자사 개인정보처리방침과 보관 정책에 따라 거주 지역 밖에서 데이터를 처리할 수 있습니다. 스튜디오는 개인정보를 판매하지 않습니다.",
+          "이 웹페이지를 방문하면 호스팅 및 보안 업체인 Vercel과 Cloudflare가 페이지 제공, 보안 및 문제 해결을 위해 IP 주소, 브라우저 정보와 요청 로그를 처리할 수 있습니다. 이 페이지에는 광고가 표시되지 않습니다. Cloudflare는 페이지 로딩 시간과 같은 성능 정보도 처리할 수 있습니다."
+        ],
+        [
+          "이용자의 권리 및 문의",
+          "아래 이메일로 열람, 정정, 삭제, 동의 철회 또는 처리에 대한 이의를 요청할 수 있습니다. 부모나 법정대리인도 대신 문의할 수 있습니다. 현지 법률에 따라 보호자의 동의가 필요한 미성년자는 관련 온라인 기능을 사용하기 전에 동의를 받아야 합니다.",
+          "관련 법령에 따라 요청을 처리하고, 답변과 문제 해결 및 법적 의무 이행에 필요한 기간에만 이메일을 보관합니다. 방침이 바뀌면 변경 사항과 날짜를 이 페이지에 게시합니다."
+        ]
+      ]
+    },
+    "es": {
+      "label": "Español",
+      "app": "Guardia de la mina",
+      "title": "Política de privacidad",
+      "contact": "Contacto de privacidad",
+      "online": "Ver en la web",
+      "back": "Volver",
+      "more": "Más información",
+      "date": "Actualizada el 30 de diciembre de 2026",
+      "quick": "Gestionar o borrar datos",
+      "request": "Solicitar el borrado de datos",
+      "support": "Cómo eliminar datos de Google Play Juegos",
+      "sections": [
+        [
+          "A quién se aplica y qué guarda el dispositivo",
+          "Esta política se aplica a Guardia de la mina, el juego de OrangePaw Studio para Android dirigido a adolescentes a partir de 13 años y a adultos. Puedes jugar sin conexión como invitado sin crear una cuenta en el estudio.",
+          "El juego guarda en su espacio privado las minas superadas, las armas, las gemas, los objetos, las recompensas recibidas, el estado del tutorial, el punto de reanudación y los ajustes. Las partidas del invitado y de cada jugador se guardan por separado. El juego no envía las partidas a servidores propios del estudio."
+        ],
+        [
+          "Identidad de Google Play Juegos",
+          "Al iniciar una versión con funciones en línea, los Servicios de Google Play Juegos pueden autenticarte automáticamente según los ajustes del dispositivo. Google puede tratar el ID de jugador, el alias, el avatar y datos de uso y diagnóstico para verificar tu identidad, ofrecer funciones y mejorar el servicio. El juego utiliza el ID para distinguir las partidas y muestra tu alias.",
+          "Al vincular tu progreso por primera vez, confirmas qué perfil usar. Si copias el progreso de invitado se conserva el original. Volver al modo invitado no cierra la sesión de tu cuenta de Google en el dispositivo. Puedes gestionar el inicio de sesión y la visibilidad del perfil en los ajustes de Google Play Juegos."
+        ],
+        [
+          "Partidas en la nube y puntuaciones",
+          "Tras iniciar sesión, abre la partida en la nube para compararla con la del dispositivo. Si eliges subirla o activar la copia automática tras una victoria, Google Play Juegos guarda el progreso, el estado del tutorial, el punto de reanudación y la hora de actualización en el espacio privado del juego en Google Drive. Esto no da acceso a otros archivos. Si hay un conflicto, tú eliges qué versión conservar.",
+          "La sincronización de resultados es independiente de las copias de seguridad. Cuando eliges enviar tu puntuación para ver una clasificación de Google Play, se transmite el resultado válido de ese modo. Al activar la sincronización también se envían los mejores resultados de la campaña y del modo infinito y los logros obtenidos. Si se interrumpe la conexión, el juego vuelve a intentarlo. Desactivarla detiene los envíos automáticos futuros y conserva los registros anteriores. Tus ajustes de Google Play Juegos controlan quién ve tu perfil y tus resultados."
+        ],
+        [
+          "Anuncios con recompensa y privacidad",
+          "Tú decides si quieres ver vídeos con recompensa de Google AdMob. Al iniciar el juego con conexión, la plataforma de mensajes de usuario de Google (UMP) puede consultar tus preferencias y mostrar avisos según tu región, aunque no veas anuncios. El SDK de anuncios puede iniciarse en cuanto se permitan las solicitudes. El juego solo solicita un vídeo cuando decides verlo. Las versiones de prueba pueden mostrar anuncios de prueba.",
+          "El SDK de anuncios de Google puede recoger y compartir la IP y la ubicación aproximada deducida de ella, el ID de publicidad, el ID de conjunto de aplicaciones, otros identificadores de dispositivo o cuenta cuando proceda, aperturas de la aplicación, pulsaciones, visualizaciones de vídeos, registros de fallos y diagnósticos de rendimiento. Se usan para mostrar anuncios, medir su eficacia, realizar análisis y prevenir fraudes. El tratamiento varía según la región, el dispositivo y tus ajustes.",
+          "En Cuenta y servicios → Privacidad → Privacidad de anuncios puedes revisar o cambiar tus preferencias y retirar el consentimiento cuando esté disponible en tu región. También puedes gestionar el ID de publicidad en los ajustes de Android."
+        ],
+        [
+          "Compartir resultados",
+          "El menú de Android permite compartir texto o una imagen que puede incluir el título del juego, el progreso, los logros y un enlace al juego. La imagen no incluye datos de cuenta. Tú eliges la aplicación y el destinatario. El juego no lee tus contactos. El servicio receptor aplica su propia política. Al iniciarse o crear otra imagen, el juego intenta eliminar las imágenes de la caché que tengan más de 24 horas."
+        ],
+        [
+          "Gestionar o borrar datos",
+          "En Guardia de la mina, abre Cuenta y servicios → Gestionar datos. Elige «Borrar partida local» y confirma dos veces para eliminar la partida activa. Borrar el almacenamiento de la aplicación en Android o desinstalar el juego elimina todos sus datos locales, incluidas otras partidas y preferencias. Sin copia de seguridad no podrás recuperar el progreso.",
+          "Inicia sesión con el perfil correspondiente y elige «Borrar la partida de la nube» en el mismo menú. Confirma dos veces. Las partidas locales y las de la nube se borran por separado. Ninguna de estas acciones elimina tu cuenta de Google, logros o clasificaciones. También puedes borrar los datos del juego desde tu perfil de Google Play Juegos.",
+          "Incluso después de desinstalar el juego, puedes escribir a OrangePaw Studio al correo que figura a continuación para pedir ayuda o solicitar el borrado de los datos que conservamos. Indica el título del juego, los datos que quieres borrar y solo la información necesaria para identificarlos. No envíes contraseñas, códigos de verificación ni documentos de identidad. Verificaremos la solicitud y te indicaremos qué registros debes gestionar con Google."
+        ],
+        [
+          "Conservación, seguridad y proveedores",
+          "Las partidas locales y en la nube se conservan hasta que se sobrescriben o se borran. Los Servicios de Google Play Juegos y el SDK de anuncios de Google cifran la transmisión mediante HTTPS o TLS. Google trata los datos según sus políticas de privacidad y conservación y puede hacerlo fuera de tu región. El estudio no vende tus datos personales.",
+          "Al acceder a esta página, nuestros proveedores de alojamiento y seguridad Vercel y Cloudflare pueden tratar la IP, datos del navegador y registros de solicitudes para mostrar y proteger la página y solucionar problemas. Esta página no muestra anuncios. Cloudflare también puede tratar datos de rendimiento, como el tiempo de carga de la página."
+        ],
+        [
+          "Tus derechos y cómo contactar",
+          "Usa el correo que figura abajo para solicitar el acceso, la rectificación o el borrado de datos, retirar tu consentimiento u oponerte al tratamiento. Los padres o tutores también pueden contactar en nombre de un menor. Cuando la legislación local lo exija, los menores deben obtener el consentimiento de su representante legal antes de usar las funciones en línea correspondientes.",
+          "Atendemos las solicitudes conforme a la legislación aplicable. Solo conservamos los mensajes el tiempo necesario para responder, resolver el problema y cumplir las obligaciones legales. Publicaremos los cambios de esta política aquí con la fecha de actualización."
+        ]
+      ]
+    }
+  }
+}

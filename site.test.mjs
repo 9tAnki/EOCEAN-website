@@ -167,7 +167,9 @@ test("Assets stay local and the email contact remains available", () => {
 test("The production bundle includes exactly the referenced public files", () => {
   const sources = ["app.js", "collection.js", "index.html", "site.css", "app-ads.txt"];
   assert.deepEqual(readdirSync("dist").sort(), [...sources, "art", "privacy"].sort());
-  assert.deepEqual(readdirSync("dist/privacy").sort(), ["language.js", "orange-skewers.html", "policy.css"]);
+  assert.deepEqual(readdirSync("dist/privacy").sort(), [
+    "deep-rock-watch.css", "deep-rock-watch.html", "language.js", "orange-skewers.html", "policy.css",
+  ]);
   assert.deepEqual(readdirSync("dist/art").sort(), [...assets].map((file) => file.slice(4)).sort());
   for (const path of [...assets, ...sources]) {
     const data = readFileSync("dist/" + path);
@@ -211,5 +213,42 @@ test("Orange Skewers privacy policy includes all locales as static text with wor
   for (const name of ["language.js", "policy.css"]) {
     const content = readFileSync("dist/privacy/" + name);
     assert.ok(page.includes(name + "?v=" + createHash("sha256").update(content).digest("hex").slice(0,12)));
+  }
+});
+
+test("Deep Rock Watch publishes a complete privacy and deletion path in every supported language", () => {
+  const doc = JSON.parse(readFileSync("privacy/deep-rock-watch.json", "utf8"));
+  const site = readFileSync("dist/privacy/deep-rock-watch.html", "utf8");
+  const expected = ["zh-CN", "zh-TW", "en", "fr", "ja", "ko", "es"];
+  assert.deepEqual(Object.keys(doc.texts), expected);
+  assert.equal(doc.package, "cn.eoceantech.deeprockwatch");
+  assert.equal(doc.url, "https://www.eoceantech.cn/privacy/deep-rock-watch.html");
+  assert.ok(site.includes('<link rel="canonical" href="' + doc.url + '">'));
+  assert.ok(site.includes(doc.package) && site.includes(doc.developer));
+  assert.match(site, /rock-icon\.webp/);
+  assert.doesNotMatch(site, /orange-icon|skewers|小橘烤串|Ginger’s Grill|<iframe|<form|<script[^>]+https:|localhost/i);
+  const ids = [...site.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]);
+  assert.equal(ids.length, new Set(ids).size);
+  for (const [, target] of site.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(target));
+  for (const [lang, copy] of Object.entries(doc.texts)) {
+    const article = site.split('<article id="' + lang + '" lang="' + lang + '">')[1].split("</article>")[0];
+    assert.equal(copy.sections.length, 8);
+    assert.ok(article.includes(copy.title) && article.includes(copy.app) && article.includes(copy.date));
+    for (const line of copy.sections.flat()) {
+      assert.ok(line.length && article.includes(line.replaceAll("&", "&amp;")));
+    }
+    assert.ok(article.includes('href="#' + lang + '-s5">' + copy.quick));
+    const erase = article.split('<section id="' + lang + '-s5">')[1].split("</section>")[0];
+    assert.ok(erase.includes(copy.app) && erase.includes(copy.request) && erase.includes("OrangePaw Studio"));
+    assert.ok(erase.includes("mailto:" + doc.email + "?subject=" + encodeURIComponent(copy.app + " - " + copy.request)));
+    assert.ok(erase.includes("https://support.google.com/googleplay/answer/9130646?hl=" + lang));
+    for (const term of ["AdMob", "UMP", "Google Drive", "HTTPS", "24", "13", "Vercel", "Cloudflare"]) {
+      assert.ok(article.includes(term));
+    }
+  }
+  assert.doesNotMatch(readFileSync("dist/privacy/language.js", "utf8"), /fetch\(|localStorage|document\.cookie|sendBeacon/);
+  for (const name of ["language.js", "policy.css", "deep-rock-watch.css"]) {
+    const digest = createHash("sha256").update(readFileSync("dist/privacy/" + name)).digest("hex").slice(0,12);
+    assert.ok(site.includes(name + "?v=" + digest));
   }
 });
